@@ -1,72 +1,55 @@
-<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/sec-society.svg" alt="Law and Crime" width="100%">
+<img src="images/art/hero-law-and-crime.svg" alt="Law and Crime" width="100%">
 
-# Law and Crime
+Settlements keep the law with their eyes: **a crime is a crime when someone sees it.** A witness is a resident or guard
+within about **24 blocks**, with a clear line of sight, and awake.
 
-Settlements keep the law, and they keep it with their eyes: **a crime is a crime when someone sees it.** A witness is a
-resident or guard within about **24 blocks** with a clear line of sight, and awake.
+## ◆ What counts as a crime
 
-## What counts as a crime
+<img src="images/art/fines.svg" alt="Fines from breaking property to killing one of the watch" width="100%">
 
-| Crime | Fine |
-|---|---|
-| **Breaking property** — the settlement's own buildings, fields, fences, streets, plazas, docks and walls | Twice the block's worth (at least 5 Bits) |
-| **Breaking something valuable** — a chest, door, bed, crafting table or workstation, anywhere in town and up to 24 blocks beyond it | Twice its worth (at least 15 Bits) |
-| **Theft** — taking from a settlement's chest, barrel or other container | One and a half times what you took (at least 10 Bits) |
-| **A failed pickpocket** | Scaled to what you tried to take |
-| **Striking livestock** in a settlement's fields, pens or barns | 10 Bits |
-| **Slaughtering livestock** there | 25 Bits |
-| **Assaulting a townsman** | 90 Bits |
-| **Assaulting one of the watch** | 180 Bits |
-| **Killing a townsman** | 450 Bits |
-| **Killing one of the watch** | 900 Bits |
+| | |
+|:-:|---|
+| <img src="images/icons/tower.svg" width="30"> | **Only what the town built is its property** — its buildings, fields, fences, streets, plazas, docks and walls. Felling a tree in the square or digging soil between houses is not a crime. |
+| <img src="images/icons/general.svg" width="30"> | **Valuables** — chests, doors, beds, crafting tables, workstations — count anywhere in town and 24 blocks beyond. |
+| <img src="images/icons/farmer.svg" width="30"> | **Livestock** means animals in the town's fields, pens and barns; one loose in the street is not. |
+| <img src="images/icons/key.svg" width="30"> | **Blocks you placed are yours** to take back; flowers, grass, leaves, twigs and pebbles are free. |
+| <img src="images/icons/coin.svg" width="30"> | **Fines follow worth**: property twice its value, theft one and a half times what you took. A storage block is worth what it holds. |
+| <img src="images/icons/eye.svg" width="30"> | **Theft and assault raise an alarm**: guards converge, civilians flee and remember you. |
+| <img src="images/icons/swords.svg" width="30"> | **Murder needs no witness** — a body is its own evidence — and every guard and knight in sight turns on the killer. |
+| <img src="images/icons/scroll.svg" width="30"> | **Witnessed crimes add up** into one open case until it is settled. Unseen crimes are never charged. |
 
-- **Only what the town built is its property.** Felling a tree in the square, digging soil between houses or picking
-  flowers is not a crime. Animals wandering loose in the street are not livestock.
-- **Blocks you placed are yours** to take back.
-- **Trivial things are free**: flowers, grass, leaves, twigs, pebbles and the like.
-- **Fines are valued on what was taken or broken** — a storage block is worth what it holds, so a hay bale is fined like
-  a few sheaves of wheat, not like a block of iron.
-- **Theft and assault raise an alarm.** Guards converge, civilians flee, and they remember who did it.
-- **Murder needs no witness** — a body is its own evidence — and every guard and knight in sight turns on the killer at
-  once.
-- **Witnessed crimes add up.** Once a case is open, every further witnessed crime adds to its fine until it is settled.
-  Unseen crimes are never charged.
+## ◆ Arrest
 
-## Arrest
+<img src="images/art/arrest.svg" alt="Seen, the watch comes, the charge, cells, resist" width="100%">
 
-When a crime is seen, the nearest guard walks over. When they reach you, you both stand still and **the charge is read**.
-You choose:
+When the guard reaches you, you both stand still and **the charge is read**. **Pay** the fine; go to the **cells** — 5
+minutes up to 50 Bits, 15 up to 300, 30 beyond; or **resist**, and every guard and knight nearby attacks, the fine
+doubles and 5 minutes are added. Escape, and you stay **wanted** for 15 minutes or until you die.
 
-1. **Pay the fine** in Bits — if you can.
-2. **Go to the cells.** The sentence follows the fine: **5 minutes** up to 50 Bits, **15 minutes** up to 300, **30
-   minutes** beyond that.
-3. **Resist** — and every guard and knight nearby attacks. Resisting **doubles the fine** and adds **5 minutes** to any
-   sentence.
+## ◆ The watch
 
-If you get away, you stay **wanted** for **15 minutes**, or until you die.
+<img src="images/icons/guard.svg" width="30" align="left"> Guards can be **talked to**, **pickpocketed** and **bribed** —
+but do not trade. About 20 Bits at a time improves a **poor standing with the settlement**, up to neutral; it never
+changes what a particular person thinks of you, and never clears a fine, a case or wanted status.
 
-## The watch
+## ◆ Stealth
 
-Guards can be **talked to**, **pickpocketed** and **bribed**, but they do not trade. A bribe — about 20 Bits a time —
-improves a **poor standing with the settlement** a little at a time, up to neutral. It never erases what a particular
-person thinks of you, and it never clears a fine, a pending case or wanted status. What you pay goes into that guard's
-own purse.
+<img src="images/art/stealth-eye.svg" alt="The stealth eye: unseen, half-seen, seen" width="100%">
 
-## Stealth
+Crouch to move carefully; the **eye** by your crosshair shows how seen you are. Residents, guards and creatures share one
+model of detection:
 
-**Crouch** to move carefully. While crouched, an **eye** by your crosshair shows whether you are unseen, half-seen or
-seen. Residents, guards and hostile creatures all use the same model of detection:
+| | |
+|:-:|---|
+| <img src="images/icons/sun.svg" width="30"> | **Light** — darkness hides you. |
+| <img src="images/icons/figure.svg" width="30"> | **Facing** — someone looking away does not see you. |
+| <img src="images/icons/tower.svg" width="30"> | **Line of sight and cover** — walls and corners break it. |
+| <img src="images/icons/hood.svg" width="30"> | **Skill** — Stealth & Subterfuge makes you harder to notice. Moving unseen earns its experience. |
 
-- **Light** — darkness hides you.
-- **Facing** — someone looking the other way does not see you.
-- **Line of sight and cover** — walls, corners and cover break it.
-- **Skill** — the Stealth & Subterfuge tree makes you harder to notice.
+Prowlers are natural at it; Hares, Packers and Drakara learn it slowly.
 
-An undetected, crouched player does not draw anyone's passing gaze. Moving unseen earns Stealth experience. Prowlers are
-natural at it; Hares, Packers and Drakara learn it slowly.
+## ◆ Pickpocketing
 
-## Pickpocketing
-
-Crouch and use a resident to see what they carry. Each item shows its **chance**, worked out from your skill, how
-visible you are and how valuable the item is, and recalculated as conditions change. Your mark stands still while you
-rummage. **A failure is a crime** — and so is being seen.
+<img src="images/icons/hood.svg" width="30" align="left"> Crouch and use a resident to see what they carry, each item with
+its **chance** — from your skill, how visible you are and the item's worth, recalculated as things change. Your mark
+stands still while you rummage. **Failing is a crime**, and so is being seen.

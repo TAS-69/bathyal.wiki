@@ -1,67 +1,72 @@
+<img src="images/art/hero-settlements.svg" alt="Settlements" width="100%">
+
+<img src="images/art/facts-settlements.svg" alt="Buildings, settlements per land and piers" width="100%">
+
+**40 settlements** — capitals, cities, towns and villages, **3,113 buildings** in all — laid out from
+the map rather than scattered, and joined by **121 roads**.
+
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/city-plans.png" alt="The street plans of Valeria, Everbloom and Firehaven" width="100%">
 
-# Settlements
+## ◆ How each people builds
 
-The world has **40 settlements** — capitals, cities, towns and villages, **3,113 buildings** in all —
-laid out from the map rather than scattered, and joined by **121 roads**. **21** of them are harbours,
-with **76 piers** between them.
+| | Land | Architecture |
+|:-:|---|---|
+| <img src="images/icons/sun.svg" width="34"> | **Alderyn** | Large **Roman-inspired stone** — columns, colonnades, tiled roofs; walled cities with gatehouses and towers, districts and markets, the beginnings of industry, and **slums outside the walls**. |
+| <img src="images/icons/leaf.svg" width="34"> | **Veridia** | **Grown, not built** — druidic homes woven into living trees, raised into the canopy and blended with the forest. No industry. |
+| <img src="images/icons/flame.svg" width="34"> | **Suraza** | **Dark stone fortresses**, defensive and dominating, on hard ground — the capital inside a volcano — and **nomad camps** on the move. |
 
-## How each people builds
+<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/settlements.jpg" alt="A walled Alderyn city and the slums outside it" width="100%">
 
-| Land | Architecture |
+## ◆ What a settlement is like
+
+| | |
 |---|---|
-| **Alderyn** | Large **Roman-inspired stone**: columns, colonnades, tiled roofs, walled cities with gatehouses and towers. The great cities have districts, markets and the beginnings of industry — and **slums outside the walls**. |
-| **Veridia** | **Grown, not built**: druidic, organic homes woven into living trees, raised into the canopy and blended with the forest. No industry. |
-| **Suraza** | **Dark stone fortresses**, defensive and dominating, built into hard country — the capital inside a volcano — and **nomad camps** on the move across the sands. |
+| <img src="images/icons/tower.svg" width="28"> **Walls that close** | Gatehouses, towers and postern gates, meant to be walked around and through. |
+| <img src="images/icons/road.svg" width="28"> **Streets to walk** | Graded paths and stairs; every road leads somewhere. |
+| <img src="images/icons/smith.svg" width="28"> **Shopfronts by trade** | A baker's oven, a smith's forge bay, a tailor's jettied floor, a herbalist's glasshouse. |
+| <img src="images/icons/chandler.svg" width="28"> **Dressed squares** | Benches, handcarts, woodpiles, washing lines, tethered animals, lamps at night. |
+| <img src="images/icons/farmer.svg" width="28"> **Farmland** | Belts of fields and pastures with livestock, fences and gates. |
+| <img src="images/icons/figure.svg" width="28"> **Residents** | Townsfolk in trade dress, with names and voices that match them, following home, work and rest. |
+| <img src="images/icons/guard.svg" width="28"> **The watch** | Guards in every settlement, and each land's knights — the Church's in Alderyn, elven in Veridia, Drakara in Suraza. |
 
-## What a settlement is like
+## ◆ Discovering a settlement
 
-- **Walls that close.** Cities are walled, with gatehouses, towers and small postern gates, and the walls are meant to
-  be walked around and through rather than climbed.
-- **Streets meant to be walked.** Approaches use graded paths and stairs; every road leads somewhere.
-- **Shopfronts shaped by their trade** — a baker's oven, a smith's forge bay, a tailor's jettied upper floor, a
-  herbalist's glasshouse.
-- **Dressed squares** with benches, handcarts, woodpiles, washing lines, tethered animals and lamps that light at night.
-- **Farmland belts and pastures** around them, with livestock, fences and gates.
-- **Residents who live there.** Townsfolk in trade dress, with names and voices matched to who they are, follow home,
-  work and rest routines; the mix of peoples changes from land to land.
-- **Guards and knights.** Each settlement keeps a watch, and each land has its own knights — the Church's knights in
-  Alderyn, elven knights in Veridia and Drakara knights in Suraza.
+A settlement is **discovered** the first time you cross its edge — about 42 blocks out for a village, 150 for a capital.
+The camera lifts away and sweeps across the place, then returns; its trades are then marked on your map, and arrivals
+are noted: *Discovered the village of …* · *Entered the town of …* · *Left the city of …*
 
-## Discovering a settlement
+## ◆ Services
 
-A settlement is **discovered** the first time you cross its edge — about 42 blocks out for a village and 150 for a
-capital. The camera lifts away from you for a few seconds and sweeps across the place so you can see it whole, then
-returns. From then on its trades are marked on your map, and arriving and leaving are noted:
-*"Discovered the village of …"*, *"Entered the town of …"*, *"Left the city of …"*.
+<img src="images/art/services.svg" alt="Shop trades" width="100%">
 
-## Services
+| | |
+|---|---|
+| <img src="images/icons/general.svg" width="28"> **Shops** | One general shop in a village, a compact market in a town, whole districts of specialists — marked ◆ — in a city. |
+| <img src="images/icons/carter.svg" width="28"> **Travel** | Paid passage from every town, city and capital; stables in Alderyn and Suraza, and in Wrenfield, Ashkar and Tharok. |
+| <img src="images/icons/chandler.svg" width="28"> **Inns** | A room, a meal and a bed — and that bed becomes your return point. |
+| <img src="images/icons/smith.svg" width="28"> **Smiths** | Appraise, repair, buy, sell and (optionally) reforge individual pieces. |
+| <img src="images/icons/scroll.svg" width="28"> **Craftspeople** | Apprenticeships in their trade; masters help you respecialise. |
 
-What a place offers grows with its size.
+Shops and travel: [Economy and Trade](Economy-and-Trade) · harbour trades: [Ships and the Sea](Ships-and-the-Sea) ·
+crime: [Law and Crime](Law-and-Crime).
 
-- **Shops.** A village has one general shop, a town a compact market, and a city or capital whole market districts of
-  specialist shopkeepers, each marked ◆ on their nameplate.
-- **Regional travel.** Every town, city and capital offers paid passage to the others on the same land. Alderyn and
-  Suraza's larger settlements have stablemasters selling horses or camels; three villages — Wrenfield, Ashkar and
-  Tharok — keep a small stable.
-- **Inns** rent a room, a meal and a bed for the night, and make that bed your return point.
-- **Smiths** appraise, repair, buy and sell individual pieces of equipment, and offer optional reforging.
-- **Craftspeople** take apprentices in their trade, and masters can help you respecialise.
-- **Harbour trades** — shipwright, refit yard, gunsmith, chandler, harbourmaster and sailors' hall — in harbour
-  settlements.
+## ◆ Harbours
 
-Shops, inns and travel are described on [Economy and Trade](Economy-and-Trade); harbour trades on
-[Ships and the Sea](Ships-and-the-Sea); crime in a settlement on [Law and Crime](Law-and-Crime).
+<img src="images/photo/coast.jpg" alt="A coastal settlement" width="100%">
 
-## Harbours
+<img src="images/art/harbour-trades.svg" alt="Shipwright, refit yard, gunsmith, chandler, harbourmaster, sailors' hall" width="100%">
 
-<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/shot-harbour.jpg" alt="A coastal settlement in the running game" width="100%">
+**21 harbours** with **76 piers**: railed quays, bollards, cargo and cranes, and real port buildings
+ashore — the harbourmaster's tower, customs house, storehouses, ropewalk, slipways, shipwrights, chandlery, sailors' inn
+and lighthouses. The road runs down to the water and every pier can be walked end to end.
 
-Harbours carry **railed quays, bollards, cargo and cranes**, and real port buildings ashore: the harbourmaster's tower,
-customs house, storehouses, ropewalk, slipways, shipwrights, chandlery, sailors' inn and lighthouses. The road runs down
-to the water and every pier can be walked end to end.
+## ◆ Every settlement
 
-## All settlements
+<img src="images/photo/map-alderyn.png" alt="Alderyn" width="100%">
+
+<img src="images/photo/map-veridia.png" alt="Veridia" width="100%">
+
+<img src="images/photo/map-suraza.png" alt="Suraza" width="100%">
 
 ### Alderyn — The Valerian Empire
 

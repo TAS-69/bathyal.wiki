@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="tree">
+<g transform="translate(0.0 0.0) scale(2.0000)"><polygon points="12,1 22,6 20,17 12,23 4,17 2,6" fill="#0F3D46" stroke="#B7A57A" stroke-width="1"/><g fill="none" stroke="#B7A57A" stroke-width="1.40" stroke-linecap="round" stroke-linejoin="round"><polyline points="12,6 12,12 7,17"/><polyline points="12,12 17,17"/><polyline points="12,12 12,18"/><ellipse cx="12" cy="5" rx="1.5" ry="1.5"/><ellipse cx="6.5" cy="17.5" rx="1.5" ry="1.5"/><ellipse cx="17.5" cy="17.5" rx="1.5" ry="1.5"/><ellipse cx="12" cy="19" rx="1.5" ry="1.5"/></g></g>
+</svg>

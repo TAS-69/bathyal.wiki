@@ -1,120 +1,89 @@
-<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/sec-society.svg" alt="Factions and Faiths" width="100%">
+<img src="images/art/hero-factions-and-faiths.svg" alt="Factions and Faiths" width="100%">
 
-# Factions and Faiths
+## ◆ The three powers
 
-## The three powers
+<img src="images/art/powers.svg" alt="The Valerian Empire, the Sylvan Isles and the Drakara Dominion" width="100%">
 
-| Power | Land | Ideology | Posture |
-|---|---|---|---|
-| **The Valerian Empire** | Alderyn | Human primacy, feudal order, expansion as destiny | Aggressive and dominant |
-| **The Sylvan Isles** *(the Primordial Wreath)* | Veridia | Natural balance, diplomacy, opposition to industry | Peaceful and defensive |
-| **The Drakara Dominion** | Suraza | Martial honour, caste by proven strength, reclamation | Aggressive and isolationist |
+<img src="images/icons/sun.svg" width="30" align="left"> **The Valerian Empire.** A Roman-medieval realm of legions and
+laurels over fief and crown, barely a century old. Patrician nobility at the top, merchants and equestrians beneath,
+plebeian commoners below them and a demi-human underclass beneath all. Its creed is **human primacy**, its faith
+**Solarian Orthodoxy**, its virtues honour, duty and martial glory — and its expansion is spoken of as destiny. Ruled
+from Valeria by **Emperor Aurex Valerion**.
 
-### The Valerian Empire
+<img src="images/icons/leaf.svg" width="30" align="left"> **The Sylvan Isles** *(the Primordial Wreath)*. A **druidic**
+civilisation devoted to the balance of nature, ruled by an **Elder Queen**. The elves treat diplomacy as an art —
+measured, patient, slow — and hold industry to be a desecration of the land. They are the world's mediators and the
+moral counterweight to the Empire; they fight, with magic, when their isles are threatened, and do not seek war.
 
-A **Roman-medieval** realm of legions and laurels over fief and crown, barely a century old. Its society is rigidly
-hierarchical: a patrician nobility at the top, a merchant and equestrian middle, plebeian commoners, and a demi-human
-underclass beneath them all. Its creed is **human primacy** — that humans are the world's rightful stewards — and its
-faith is **Solarian Orthodoxy**. Honour, duty, loyalty and martial glory are its prized virtues, and its expansion is
-spoken of as destiny rather than aggression. The industry of its great cities is a source of civic pride. It is ruled
-from Valeria by **Emperor Aurex Valerion** ([Notable Figures](Notable-Figures)).
+<img src="images/icons/flame.svg" width="30" align="left"> **The Drakara Dominion.** Not one people but many **clans**
+beneath a **Warlord** who unites them. Rank is set by proven strength in a rigid caste order; a warrior code prizes
+valour, ancestry and a lost golden age to **reclaim**. Smithing is sacred. Proud and territorial, the Dominion is the
+threat on the Empire's southern horizon.
 
-### The Sylvan Isles
+### How they stand
 
-A **druidic** civilisation devoted to preserving the balance of nature, ruled by an **Elder Queen**. The elves treat
-**diplomacy as an art form** — measured, patient and slow — and cherish art, music and lore as high callings. They
-hold industrialisation to be a desecration of the land. They are the world's diplomats and mediators, and the moral
-counterweight to the Empire; they fight, with magic, when their isles are threatened, but they do not seek war.
-
-### The Drakara Dominion
-
-Not one people but many **clans**, vying for dominance beneath a **Warlord** who unites them. Rank is set by proven
-strength in a rigid **caste** order; a warrior code prizes valour, ancestry and the memory of a lost golden age the
-Drakara mean to **reclaim**. Metallurgy and smithing are sacred crafts. Proud, aggressive and territorial, the Dominion
-exists abroad mainly as a threat on the Empire's southern horizon.
-
-### Where they stand with one another
-
-| | Empire | Sylvan Isles | Dominion |
-|---|---|---|---|
-| **Empire** | — | Cold peace; wary cooperation through diplomats | **Open hostility and periodic war** |
-| **Sylvan Isles** | Wary of its expansion; opposed to its industry | — | Distant distaste |
-| **Dominion** | **Hostility — the war the world most feels** | Distant | Clan rivalry within |
+<img src="images/art/relations.svg" alt="Cold peace between Empire and Isles, open hostility between Empire and Dominion, distance between Isles and Dominion" width="100%">
 
 The **Empire–Dominion frontier** is the world's main fault line. The elves are its diplomatic swing and peacekeepers.
 
-## Other groups
+### Other groups
 
-- **The demi-human communities** — the **Hearth**. The Prowlers, Packers and Hares of the human lands have no nation and
-  no cathedral, but they look after their own; your standing with them is tracked like any power's.
-- **Pirates** — a non-state power of the seas, answering to no crown, who hunt any ship worth taking. See
-  [Ships and the Sea](Ships-and-the-Sea).
-- **The Church Solaris** — the human church is a power in Alderyn in its own right, with its own knights.
-- **Bandits** — outlaws of every race who haunt the roads and the wilds. See [Combat and Creatures](Combat-and-Creatures).
+| | | |
+|:-:|---|---|
+| <img src="images/icons/hearth.svg" width="34"> | **The Hearth** | The demi-human communities of the human lands — no nation, no cathedral, but they look after their own. Your standing with them is tracked like any power's. |
+| <img src="images/icons/pirate.svg" width="34"> | **Pirates** | A non-state power of the seas that answers to no crown and hunts any ship worth taking. [Ships and the Sea](Ships-and-the-Sea) |
+| <img src="images/icons/sun.svg" width="34"> | **Church Solaris** | A power in Alderyn in its own right, with its own knights. |
+| <img src="images/icons/swords.svg" width="34"> | **Bandits** | Outlaws of every race who haunt the roads and the wilds. [Combat and Creatures](Combat-and-Creatures) |
 
-## The faiths
+<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/rule.svg" alt="" width="100%">
 
-Each land's dominant faith is the cultural home of one school of magic. **Anyone may learn any school** — the church is
-where a tradition lives and is taught, not a lock on who may use it. See [Magic](Magic).
+## ◆ The faiths
 
-| Faith | Church | Land | Magic | |
-|---|---|---|---|---|
-| **Solarian Orthodoxy** | **Church Solaris**, led by the **High Illuminators** | Alderyn | **Holy / Divine** | The sun's **Light**: order, salvation and the divine right of humans, shown in pristine glowing sunbursts. Its doctrine blames the demi-humans for the **Shattering of the Sun**. |
-| **The Weave** | **Church of the Weave** | Veridia | **Druidic / Nature** | Veneration of the living web of growth and the cycle of the land. Magic is used to nurture, heal and harmonise, never to dominate. |
-| **The Primordial Forge** | **Church of the Forge** | Suraza | **Elemental / Forge** | Strength, fire and metal; smithing is sacred. Seated in Firehaven, inside the volcano. |
+<img src="images/art/faiths.svg" alt="The four faiths" width="100%">
 
-### The Hearth-Tales
+Each land's faith is the cultural home of one school of magic, but **anyone may learn any school** — the church is where a
+tradition is taught, not a lock on who may use it. See [Magic](Magic).
 
-Barred from the cathedrals by a doctrine that blames them, the demi-humans of Alderyn built an underground faith of
-their own: **the Hearth-Tales** (the Ember Traditions, the Hearth-Ember). They revere not the sun but the **residual
-warmth of the hearth** — the heat that keeps a pack or a family alive through the cold night. They worship in **hidden
-shrines in slums and cellars**, by sharing warmth, by burning small effigies of their oppressors, and by passing down
-oral histories. It has no magic school.
+**Solarian Orthodoxy** preaches the sun's **Light** — order, salvation and the divine right of humans — in pristine
+glowing sunbursts, led by the **High Illuminators**, and blames the demi-humans for the **Shattering of the Sun**.
+**The Weave** venerates the living web of growth; magic is for nurturing, healing and harmony, never domination.
+**The Primordial Forge** keeps strength, fire and metal sacred from its seat inside Firehaven's volcano.
 
-The same peoples live their faith very differently from land to land:
+**The Hearth-Tales** belong to the demi-humans barred from the cathedrals: a faith of the **warmth of the hearth**, kept in
+hidden shrines in slums and cellars, in shared warmth, small burned effigies of oppressors, and histories passed down
+by mouth. It has no magic school.
 
-- **Alderyn** — the Hearth-Tales are **outlawed**, and their gatherings are treated as heresy.
-- **Veridia** — demi-humans are **welcomed into the Weave**; Prowlers and Hares thrive there as scouts and gatherers.
-  It is the one land where a demi-human may worship openly.
-- **Suraza** — demi-humans are forced into the lowest martial castes, or worse. What faith they keep is a hard,
-  desperate strain of the Forge.
+| | Alderyn | Veridia | Suraza |
+|---|---|---|---|
+| **The Hearth-Tales** | <img src="images/icons/scales.svg" width="18"> Outlawed; gatherings treated as heresy | <img src="images/icons/leaf.svg" width="18"> Welcomed into the Weave — the one place to worship openly | <img src="images/icons/flame.svg" width="18"> The lowest castes keep a desperate strain of the Forge |
 
-## Standing
+<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/rule.svg" alt="" width="100%">
 
-Standing is tracked **three ways at once**, and all three shape prices, greetings, what people say to you and what
-work you are offered.
+## ◆ Standing
 
-1. **Faction standing** — your tier with each power, on a seven-step ladder:
-   **Hated → Hostile → Disliked → Neutral → Liked → Honored → Exalted.** It moves with the quests you complete, the
-   settlements you defend and the magic you are seen to use.
-2. **Settlement standing** — what a particular town thinks of you, from −100 to 100. Defending it and doing its
-   work raise it. It shifts that settlement's prices by up to 10%.
-3. **Personal regard** — what an individual resident thinks of you, from −100 to 100, shown on their card when you
-   talk to them.
+Standing is tracked **three ways at once**, and all three shape prices, greetings, conversation and the work you are
+offered.
 
-Residents belong to the power of their home land and keep that allegiance when they travel. A **Hated** player is
-refused conversation.
+<img src="images/art/standing-ladder.svg" alt="Hated, Hostile, Disliked, Neutral, Liked, Honored, Exalted" width="100%">
+
+| | | |
+|:-:|---|---|
+| <img src="images/icons/crown.svg" width="34"> | **Faction standing** | Your tier with each power, on the seven-step ladder above. Quests, the defence of settlements and the magic you are seen using move it. |
+| <img src="images/icons/tower.svg" width="34"> | **Settlement standing** | What one town thinks of you, −100 to 100. Defending it and doing its work raise it; it moves its prices by up to 10%. |
+| <img src="images/icons/figure.svg" width="34"> | **Personal regard** | What one resident thinks of you, −100 to 100, shown on their card. |
+
+Residents belong to the power of their home land and keep it when they travel. A **Hated** player is refused
+conversation.
 
 ### Where you start
 
-**Your race sets your starting standing**, because the world is unfair. These are the baselines:
+**Your race sets your starting standing**, because the world is unfair:
 
-| Race | Empire | Sylvan Isles | Dominion | Pirates | Hearth |
-|---|---|---|---|---|---|
-| **Human** | Neutral | Neutral | Disliked | Neutral | Disliked |
-| **Elf** | Disliked | **Honored** | Disliked | Neutral | Neutral |
-| **Prowler** | **Hostile** | Neutral | Disliked | Liked | **Honored** |
-| **Packer** | **Hostile** | Neutral | Neutral | Liked | **Honored** |
-| **Hare** | **Hostile** | Neutral | Disliked | Liked | **Honored** |
-| **Drakara** | **Hated** | Disliked | **Honored** | Neutral | Disliked |
+<img src="images/art/starting-standing.svg" alt="Starting standing by race and power" width="100%">
 
 ### What people think of magic
 
-Mundane work carries no social cost anywhere. **Casting where people can see you** does, depending on whose land you
-are in. Every witness reacts personally as well as reporting it to their power.
+Mundane work never costs standing. **Casting where people can see you** does — every witness reacts, and reports it to
+their power:
 
-| School | Alderyn | Veridia | Suraza |
-|---|---|---|---|
-| **Holy / Divine** | Revered | Tolerated | Tolerated |
-| **Druidic / Nature** | Tolerated | Revered | Tolerated |
-| **Elemental / Forge** | Distasteful — feared as "Drakara sorcery" | Tolerated | Revered |
+<img src="images/art/magic-perception.svg" alt="How each land regards each school of magic" width="100%">

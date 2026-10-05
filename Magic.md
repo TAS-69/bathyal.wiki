@@ -1,92 +1,68 @@
-<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/sec-progress.svg" alt="Magic" width="100%">
+<img src="images/art/hero-magic.svg" alt="Magic" width="100%">
 
-# Magic
+**Magic is studied, not bought.** There are three public schools, each the tradition of one land's church and each a
+skill tree of its own. **Anyone may learn any of them** — race and calling only make some easier. What is at stake is how
+people see you: casting in front of witnesses changes your standing.
 
-**Magic is studied, not bought.** There are three public schools, each the tradition of one land's church, and each a
-skill tree of its own. **Anyone may learn any of them** — race and calling only make some easier, and the church is
-where a tradition is taught, not who is allowed it. What *is* at stake is how people see you: casting in front of
-witnesses changes your standing (see [below](#what-people-think)).
+<img src="images/art/schools.svg" alt="Druidic / Nature, Elemental / Forge, Holy / Divine" width="100%">
 
-| School | Church | Land | Character | Mana well |
-|---|---|---|---|---|
-| **Druidic / Nature** | Church of the Weave | Veridia | Growth, roots, healing, ice and storm | **Weave-Well** |
-| **Elemental / Forge** | Church of the Forge | Suraza | Fire, force and the forge; martial empowerment | **Forgeheart** |
-| **Holy / Divine** | Church Solaris | Alderyn | Light, warding, blessing, healing and smiting | **Dawnlight** |
-
-Spellcasting runs on **Iron's Spells 'n Spellbooks**. Spells cost **mana**, which regenerates, and the heaviest have
+Spellcasting runs on **Iron's Spells 'n Spellbooks**: spells cost **mana**, which regenerates, and the heaviest have
 cooldowns.
 
-## Beginning a school
+## ◆ Beginning a school
 
-1. **Study.** Crouch and use a **lectern** while holding the school's token — an **oak sapling** for Nature,
-   **charcoal** for Forge, a **candle** for Holy. Study is deliberately slow, and it earns the school's first
-   experience.
-2. **The root.** Unlocking the school's root gives you a bound **spellbook** with a first spell permanently inscribed:
-   **Oakskin** (Nature), **Firebolt** (Forge) or **Guiding Bolt** (Holy). It can be cast again and again, mana and
-   cooldown permitting, so casting itself becomes a slow path to the next node.
-3. **Branches.** Later branch milestones allow Uncommon, Rare, Epic and finally Legendary spells. From there, **casting is
-   the main source of experience**.
+<img src="images/art/magic-steps.svg" alt="Study, the root, branches, catalysts" width="100%">
 
-The **Grove-Warden**, **Ember-Initiate** and **Acolyte** callings begin with a working start in their school.
+| | School | Study token | First spell, inscribed for good |
+|:-:|---|---|---|
+| <img src="images/icons/leaf.svg" width="30"> | **Nature** | an **oak sapling** | **Oakskin** |
+| <img src="images/icons/flame.svg" width="30"> | **Forge** | **charcoal** | **Firebolt** |
+| <img src="images/icons/sun.svg" width="30"> | **Holy** | a **candle** | **Guiding Bolt** |
 
-## The grimoire
+Crouch and use a **lectern** with the token to study — slowly. Unlocking the school's root binds a spellbook with the
+first spell; it can be cast again and again, so casting itself becomes the road onward. Later branches allow Uncommon,
+Rare, Epic and finally Legendary spells. The **Grove-Warden**, **Ember-Initiate** and **Acolyte** callings begin with a
+working start in their school.
 
-Each school keeps a **grimoire** — a named spellbook worn in your spellbook slot — holding **every spell its tree has
-taught you**, inscribed at the highest level your rank allows. It is rebuilt whenever you learn more or rank up.
+## ◆ The grimoire
 
-| School | Spells its tree teaches |
-|---|---|
-| **Nature** | Icicle, Root, Poison Splash, Electrocute, Shockwave, Frostwave, Ice Block, Ice Tomb, Firefly Swarm, Summon Polar Bear, Blight, Chain Lightning, Lightning Lance, Thunderstorm |
-| **Forge** | Fire Arrow, Scorch, Gust, Firecracker, Spectral Hammer, Magma Bomb, Fireball, Wall of Fire, Shield, Heat Surge, Flaming Strike, Flaming Barrage, Arrow Volley, Blaze Storm, Fire Breath, Raise Hell |
-| **Holy** | Blessing of Life, Fortify, Heal, Divine Smite, Cloud of Regeneration, Greater Heal, Healing Circle, Haste, Cleanse, Sunbeam, Wisp, Angel Wings |
+Each school keeps a **grimoire** — a named spellbook in your spellbook slot holding **every spell its tree has taught
+you**, at the highest level your rank allows, rebuilt whenever you learn more.
 
-## Mana wells
+| | Spells its tree teaches |
+|:-:|---|
+| <img src="images/icons/leaf.svg" width="30"> | Icicle · Root · Poison Splash · Electrocute · Shockwave · Frostwave · Ice Block · Ice Tomb · Firefly Swarm · Summon Polar Bear · Blight · Chain Lightning · Lightning Lance · Thunderstorm |
+| <img src="images/icons/flame.svg" width="30"> | Fire Arrow · Scorch · Gust · Firecracker · Spectral Hammer · Magma Bomb · Fireball · Wall of Fire · Shield · Heat Surge · Flaming Strike · Flaming Barrage · Arrow Volley · Blaze Storm · Fire Breath · Raise Hell |
+| <img src="images/icons/sun.svg" width="30"> | Blessing of Life · Fortify · Heal · Divine Smite · Cloud of Regeneration · Greater Heal · Healing Circle · Haste · Cleanse · Sunbeam · Wisp · Angel Wings |
 
-Each school has a node that makes **mana return twice as fast** while you are in its own element: Nature's
-**Weave-Well**, Forge's **Forgeheart** and Holy's **Dawnlight**.
+## ◆ Mana wells and arts
 
-## Arts
+Each school has a node that makes **mana return twice as fast** in its own element — Nature's **Weave-Well**, Forge's
+**Forgeheart**, Holy's **Dawnlight** — and teaches **arts**, abilities of its own:
 
-Beyond spells, each tree teaches **arts** — abilities of the school's own:
+| | Arts |
+|:-:|---|
+| <img src="images/icons/leaf.svg" width="30"> | Weave-mend · beast calm · thorn-root · bark shield · bloom-heal · grove sanctuary · a wild wolf ally · storm-call · lifebind, saving a falling ally |
+| <img src="images/icons/flame.svg" width="30"> | Molten weapon · quake landing · forge temper · flame aura · warforge mending · ember shell |
+| <img src="images/icons/sun.svg" width="30"> | Blessing cleanse · sanctuary ward · radiant blade · consecration · beacon shield · martyr's share |
 
-| School | Arts |
-|---|---|
-| **Nature** | Weave-mend, beast calm, thorn-root, bark shield, bloom-heal, grove sanctuary, a wild wolf ally, storm-call, and lifebind — saving a falling ally |
-| **Forge** | Molten weapon, quake landing, forge temper, flame aura, warforge mending, ember shell |
-| **Holy** | Blessing cleanse, sanctuary ward, radiant blade, consecration, beacon shield, martyr's share |
-
-Holy's **radiant blade** and **consecration** sear whoever is attacking or targeting you.
-
-## Legendary spells and catalysts
+## ◆ Legendary spells and catalysts
 
 **Legendary** spells also spend a **catalyst** from the school's homeland:
 
-| School | Catalyst | From |
-|---|---|---|
-| **Nature** | **Weald-jade** | Veridia's lush groves |
-| **Forge** | **Emberiron ingot** | Suraza's volcanic ranges |
-| **Holy** | **Sunstone** | Alderyn's sunlit centre and south |
+<img src="images/photo/catalysts.png" alt="Weald-jade, Emberiron ingot and Sunstone" width="100%">
 
-See [Equipment and Materials](Equipment-and-Materials#regional-materials).
+## ◆ Who learns fastest
 
-## Who learns fastest
+| | |
+|:-:|---|
+| <img src="images/icons/leaf.svg" width="30"> | **Elves** learn **Nature** faster, with +10% healing and mana regeneration — and **Forge** more slowly. |
+| <img src="images/icons/hood.svg" width="30"> | **Prowlers** learn **Holy** more slowly: the organised churches outlawed their faith. |
+| <img src="images/icons/flame.svg" width="30"> | **Drakara** learn **Nature** more slowly: the Weave is the enemy's faith. |
 
-- **Elves** learn **Nature** faster, with +10% healing and mana regeneration — and learn **Forge** more slowly.
-- **Prowlers** learn **Holy** magic more slowly: the organised churches outlawed their faith.
-- **Drakara** learn **Nature** more slowly: the Weave is the enemy's faith.
+## ◆ What people think
 
-See [Races](Races).
+<img src="images/art/magic-perception.svg" alt="How each land regards each school" width="100%">
 
-## What people think
-
-Casting **where people can see you** affects your standing with the witnesses and with their power. Mundane work never
-does.
-
-| School | In Alderyn | In Veridia | In Suraza |
-|---|---|---|---|
-| **Holy** | Revered | Tolerated | Tolerated |
-| **Nature** | Tolerated | Revered | Tolerated |
-| **Forge** | Distasteful — feared as "Drakara sorcery" | Tolerated | Revered |
-
-Each school also has its own particles and sound when cast, so a Nature, Forge or Holy caster can be told apart at a
-glance — by you, and by everyone watching.
+Mundane work never costs standing; casting where people can see you does — with the witness and with their power. Each
+school also has its own particles and sound, so a caster's tradition can be told at a glance.

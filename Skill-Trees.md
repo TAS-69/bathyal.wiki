@@ -1,15 +1,18 @@
-<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/sec-progress.svg" alt="Skill Trees" width="100%">
+<img src="images/art/hero-skill-trees.svg" alt="Skill Trees" width="100%">
 
-# Skill Trees
+**25 skill trees**, all open to every race and calling. Each levels from its own work, and each level gives a
+point to spend in that tree. The rules — untrained work, apprenticeships, respecialising, learning rates — are on
+[Skills and Progression](Skills-and-Progression).
 
-There are **25 skill trees**, all open to every race and calling. Each levels from its own work, and each
-level gives a point to spend in that tree. The rules for untrained work, apprenticeships, respecialising and learning
-rates are on [Skills and Progression](Skills-and-Progression).
+<img src="images/art/trees-overview.svg" alt="The skill trees in five groups" width="100%">
 
-**How to read a tree.** Each tree opens from a root and branches. Between its **trade nodes** — listed below, with the
-text the game shows — sit smaller steps: a few per cent of a stat, a point of luck or fortune. **Keystones** come in
-exclusive pairs: take one and the other closes for good. Where a trade node gates a kind of work, it also says what that
-work costs untrained.
+### How to read a tree
+
+| | |
+|:-:|---|
+| <img src="images/art/node-trade.svg" width="40"> | **A trade node** — the tree's larger steps, drawn branching from the root. Between them sit small steps: a few per cent of a stat, a point of luck or fortune. |
+| <img src="images/art/node-gate.svg" width="40"> | **A gate** — this node lets you do a kind of work at full pace and yield. Its text says what the work costs until you have it. |
+| <img src="images/art/node-keystone.svg" width="40"> | **A keystone** — they come in pairs joined by a red **OR**: take one and the other closes for good. |
 
 | | |
 |---|---|
@@ -22,6 +25,8 @@ work costs untrained.
 ## Gathering
 
 ### Excavation
+
+<img src="images/art/tree-excavation.svg" alt="The Excavation tree" width="100%">
 
 **33 nodes** — 11 trade nodes, shown below in the order the tree opens them, and 22 small steps between them.
 
@@ -42,6 +47,8 @@ work costs untrained.
 | **Foundation Setter** | Keystone — read load and pressure. +1 armour and 20% explosion resistance. <sub>*Exclusive with Tunnel Rat.*</sub> |
 
 ### Mining
+
+<img src="images/art/tree-mining.svg" alt="The Mining tree" width="100%">
 
 **39 nodes** — 13 trade nodes, shown below in the order the tree opens them, and 26 small steps between them.
 
@@ -65,6 +72,8 @@ work costs untrained.
 
 ### Woodcutting
 
+<img src="images/art/tree-woodcutting.svg" alt="The Woodcutting tree" width="100%">
+
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
 **Experience from:** Fallen twigs (+2) · Dry shrubs (+2) · Logs (+3) · Craft a twig bundle (+1) · Craft planks (+1) · Craft a crafting table (+3)
@@ -85,6 +94,8 @@ work costs untrained.
 | **Charwarden** | Keystone — charcoal and pitch: -25% fire damage; axes wear 25% slower. <sub>*Exclusive with Sapwright.*</sub> |
 
 ### Fishing
+
+<img src="images/art/tree-fishing.svg" alt="The Fishing tree" width="100%">
 
 **42 nodes** — 14 trade nodes, shown below in the order the tree opens them, and 28 small steps between them.
 
@@ -109,6 +120,8 @@ work costs untrained.
 
 ### Foraging & Herbalism
 
+<img src="images/art/tree-foraging.svg" alt="The Foraging & Herbalism tree" width="100%">
+
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
 **Experience from:** Rare flora (+5) · Flowers (+2) · Berries, vines, mushrooms & lichen (+2)
@@ -129,6 +142,8 @@ work costs untrained.
 | **Poisoner's Garden** | Keystone — toxic flora: -30% poison and magic damage taken; +10% magic damage dealt. <sub>*Exclusive with Mycologist.*</sub> |
 
 ### Hunting & Trapping
+
+<img src="images/art/tree-hunting.svg" alt="The Hunting & Trapping tree" width="100%">
 
 **39 nodes** — 13 trade nodes, shown below in the order the tree opens them, and 26 small steps between them.
 
@@ -151,6 +166,8 @@ work costs untrained.
 | **Monster Slayer** | Keystone — +25% damage to bosses, +10% to beasts. <sub>*Exclusive with Falconer.*</sub> |
 
 ### Farming & Husbandry
+
+<img src="images/art/tree-farming.svg" alt="The Farming & Husbandry tree" width="100%">
 
 **39 nodes** — 13 trade nodes, shown below in the order the tree opens them, and 26 small steps between them.
 
@@ -176,6 +193,8 @@ work costs untrained.
 
 ### Smithing & Metallurgy
 
+<img src="images/art/tree-smithing.svg" alt="The Smithing & Metallurgy tree" width="100%">
+
 **39 nodes** — 13 trade nodes, shown below in the order the tree opens them, and 26 small steps between them.
 
 **Experience from:** Smelt metal (+3) · Forge tools & weapons (+8) · Forge armour & shields (+10) · Salvage worn gear at an anvil (+3)
@@ -198,6 +217,8 @@ work costs untrained.
 
 ### Tailoring & Leatherworking
 
+<img src="images/art/tree-tailoring.svg" alt="The Tailoring & Leatherworking tree" width="100%">
+
 **33 nodes** — 11 trade nodes, shown below in the order the tree opens them, and 22 small steps between them.
 
 **Experience from:** Craft cloth & garments (+5) · Craft leather armour (+8) · Craft wool, carpets & banners (+1)
@@ -217,6 +238,8 @@ work costs untrained.
 | **Couturier** | Keystone — courtly regalia. Villagers trade 8% cheaper and think better of you. <sub>*Exclusive with Sailwright.*</sub> |
 
 ### Masonry & Construction
+
+<img src="images/art/tree-masonry.svg" alt="The Masonry & Construction tree" width="100%">
 
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
@@ -239,6 +262,8 @@ work costs untrained.
 
 ### Cooking & Provisioning
 
+<img src="images/art/tree-cooking.svg" alt="The Cooking & Provisioning tree" width="100%">
+
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
 **Experience from:** Cook food (+2) · Prepare dishes (+3) · Eat a meal (+2)
@@ -259,6 +284,8 @@ work costs untrained.
 | **Campaign Cook** | Keystone — feed an army. +25% nourishment; allies by your campfire regenerate. <sub>*Exclusive with Master Brewer.*</sub> |
 
 ### Alchemy & Medicine
+
+<img src="images/art/tree-alchemy.svg" alt="The Alchemy & Medicine tree" width="100%">
 
 **39 nodes** — 13 trade nodes, shown below in the order the tree opens them, and 26 small steps between them.
 
@@ -282,6 +309,8 @@ work costs untrained.
 
 ### Enchanting & Runecraft
 
+<img src="images/art/tree-enchanting.svg" alt="The Enchanting & Runecraft tree" width="100%">
+
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
 **Experience from:** Enchant an item (per level) (+3 per level) · Use a grindstone (+3) · Use an anvil (+2)
@@ -302,6 +331,8 @@ work costs untrained.
 | **Curse-Weaver** | Keystone — risky hexes. +20% damage against marked (glowing) foes; +10% magic damage. <sub>*Exclusive with Sigilmaster.*</sub> |
 
 ### Engineering & Mechanisms
+
+<img src="images/art/tree-engineering.svg" alt="The Engineering & Mechanisms tree" width="100%">
 
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
@@ -326,6 +357,8 @@ work costs untrained.
 
 ### Sailing & Seamanship
 
+<img src="images/art/tree-sailing.svg" alt="The Sailing & Seamanship tree" width="100%">
+
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
 **Experience from:** Sail (per 100 blocks by boat) (+5) · Swim (per 100 blocks) (+2)
@@ -346,6 +379,8 @@ work costs untrained.
 | **Stormbinder** | Keystone — voyage anywhere. -50% drowning and -20% lightning/fire damage; +4 breath. <sub>*Exclusive with Explorer.*</sub> |
 
 ### Melee & Martial
+
+<img src="images/art/tree-melee.svg" alt="The Melee & Martial tree" width="100%">
 
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
@@ -368,6 +403,8 @@ work costs untrained.
 
 ### Ranged & Marksmanship
 
+<img src="images/art/tree-ranged.svg" alt="The Ranged & Marksmanship tree" width="100%">
+
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
 **Experience from:** Ranged damage dealt (per damage) · Defeat a foe at range (⅕ health)
@@ -389,6 +426,8 @@ work costs untrained.
 
 ### Defense & Warding
 
+<img src="images/art/tree-defense.svg" alt="The Defense & Warding tree" width="100%">
+
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
 **Experience from:** Damage blocked by a shield (per 5 blocked) · Damage taken in armour (½ per damage)
@@ -409,6 +448,8 @@ work costs untrained.
 | **Living Wall** | Keystone — hold the line. -20% damage from melee; +4 max health. <sub>*Exclusive with Counterguard.*</sub> |
 
 ### Stealth & Subterfuge
+
+<img src="images/art/tree-stealth.svg" alt="The Stealth & Subterfuge tree" width="100%">
 
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
@@ -433,6 +474,8 @@ work costs untrained.
 
 ### Druidic / Nature Magic
 
+<img src="images/art/tree-nature_magic.svg" alt="The Druidic / Nature Magic tree" width="100%">
+
 **42 nodes** — 14 trade nodes, shown below in the order the tree opens them, and 28 small steps between them.
 
 **Experience from:** Cast nature, ice or lightning spells (+2+ by cost)
@@ -456,6 +499,8 @@ work costs untrained.
 
 ### Elemental / Forge Magic
 
+<img src="images/art/tree-forge_magic.svg" alt="The Elemental / Forge Magic tree" width="100%">
+
 **39 nodes** — 13 trade nodes, shown below in the order the tree opens them, and 26 small steps between them.
 
 **Experience from:** Cast fire or evocation spells (+2+ by cost)
@@ -477,6 +522,8 @@ work costs untrained.
 | **Emberguard** | Keystone — flame armour. Unlock legendary spells. When badly hurt, a shell of embers wraps you (Fire Resistance, Absorption II; every 90 s). 25% of melee damage returned; -30% fire damage. <sub>*Exclusive with Magmawright.*</sub> |
 
 ### Holy / Divine Magic
+
+<img src="images/art/tree-holy_magic.svg" alt="The Holy / Divine Magic tree" width="100%">
 
 **39 nodes** — 13 trade nodes, shown below in the order the tree opens them, and 26 small steps between them.
 
@@ -502,6 +549,8 @@ work costs untrained.
 
 ### Survival & Wayfaring
 
+<img src="images/art/tree-survival.svg" alt="The Survival & Wayfaring tree" width="100%">
+
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
 **Experience from:** Travel on foot (per 200 blocks) (+3) · Endure the elements (fire, cold, falls, hunger) (per damage)
@@ -523,6 +572,8 @@ work costs untrained.
 
 ### Trade & Commerce
 
+<img src="images/art/tree-trade.svg" alt="The Trade & Commerce tree" width="100%">
+
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
 **Experience from:** Trade with a villager (+3 + cost/2) · Appraise a villager (+2)
@@ -543,6 +594,8 @@ work costs untrained.
 | **Banker** | Keystone — interest. +1.5 Luck; +10% experience. <sub>*Exclusive with Smuggler.*</sub> |
 
 ### Diplomacy & Charisma
+
+<img src="images/art/tree-diplomacy.svg" alt="The Diplomacy & Charisma tree" width="100%">
 
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 

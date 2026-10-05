@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/peoples.png" alt="The six playable races" width="100%">
+<img src="images/art/hero-races.svg" alt="Races" width="100%">
 
-# Races
+<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/peoples.png" alt="The six playable races" width="100%">
 
 Six peoples are playable. Each has **passive traits**, one **activated ability** on **N**, a small edge in its home
 climate, a starting purse, and a few disciplines it learns **more slowly** — never barred from anything, only slower.
@@ -22,7 +22,7 @@ Race **never locks a skill tree**. Every discipline, magic included, can be lear
 
 ## Humans
 
-<img src="images/races/human.png" alt="Human" width="160" align="right">
+<img src="images/photo/race-human.jpg" alt="Humans" width="100%">
 
 The **baseline** people and the most varied: every skin tone, hair colour and build, and none of the demi-human
 markers — no ears, tails, horns or scales. Valerian ideology prizes exactly that "purity". Humans live some seventy to
@@ -54,7 +54,7 @@ inverts — in Veridia and Suraza humans are regarded warily as imperialists.
 
 ## Elves
 
-<img src="images/races/elf.png" alt="Elf" width="160" align="right">
+<img src="images/photo/race-elf.jpg" alt="Elves" width="100%">
 
 The **tallest** people: slender, fair and graceful, with light hair in silver, blonde, soft green or blue, pointed
 ears and vivid green, blue or gold eyes. They live for **centuries**, ageing so slowly they look a fraction of their
@@ -96,7 +96,7 @@ title means anything to them, and their calm reads as aloofness. Honoured guests
 
 ## Prowlers
 
-<img src="images/races/prowler.png" alt="Prowler" width="160" align="right">
+<img src="images/photo/race-prowler.jpg" alt="Prowlers" width="100%">
 
 **Half-cats**, shorter than humans, lean and agile, with feline ears, expressive tails and sharp slit-pupilled eyes
 that see well at night. Their fur and hair run to subdued naturals and, now and then, startling pinks and blues. Quick
@@ -142,7 +142,7 @@ Fine among commoners and their own crews; eyed at the door of anywhere respectab
 
 ## Packers
 
-<img src="images/races/packer.png" alt="Packer" width="160" align="right">
+<img src="images/photo/race-packer.jpg" alt="Packers" width="100%">
 
 **Half-dogs** of human height, athletic and strong, with canine ears and tails, sharp teeth, a keen nose and earthy
 colouring. Built to keep going long after others tire.
@@ -181,7 +181,7 @@ fighting, but seen as tools rather than equals. **Respected in the barracks; ove
 
 ## Hares
 
-<img src="images/races/hare.png" alt="Hare" width="160" align="right">
+<img src="images/photo/race-hare.jpg" alt="Hares" width="100%">
 
 **Half-rabbits**, the smallest demi-humans: slight, light and quick, with tall upright ears that **swivel and droop
 with their mood**, a short cottontail, a twitchy nose and powerful legs out of all proportion to their size. Soft fur in
@@ -229,7 +229,7 @@ to the margins, Hares are kept close and **patronised** as harmless. The same lo
 
 ## Drakara
 
-<img src="images/races/drakara.png" alt="Drakara" width="160" align="right">
+<img src="images/photo/race-drakara.jpg" alt="Drakara" width="100%">
 
 **Half-dragons**, the largest and most imposing people: tall, muscular and openly fearsome, with draconic **horns,
 scale patches and a heavy tail**, fire-toned hair in white, red, pink and flame, and **glowing golden-amber eyes**. An
@@ -274,6 +274,8 @@ between the Empire and the Drakara runs deep, and fear does the rest. **A Drakar
 
 Every people carries a small temperature edge tied to its home. For scale, a full set of snow or desert clothing gives
 about 7.5.
+
+<img src="images/art/race-climate.svg" alt="Heat and cold resistance by race" width="100%">
 
 | Race | Heat | Cold | |
 |---|---|---|---|

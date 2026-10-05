@@ -1,35 +1,33 @@
-<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/sec-credits.svg" alt="Credits and Licences" width="100%">
+<img src="images/art/hero-credits-and-licences.svg" alt="Credits and Licences" width="100%">
 
-# Credits and Licences
+**This pack is a curation first.** Most of what you will touch was written by other people and given away for free.
+**Every mod is credited individually** — author, licence and page — in
+**[CREDITS.md](https://github.com/TAS-69/bathyal/blob/main/CREDITS.md)**, and every release's notes list the exact jar of
+every mod in that build.
 
-Bathyal stands on the work of a great many mod authors. **Every mod is credited individually** — with its author,
-licence and page — in **[CREDITS.md](https://github.com/TAS-69/bathyal/blob/main/CREDITS.md)**, and every release's
-notes list the exact jar of every mod in that build.
+## ◆ How the package distributes mods
 
-## How the package distributes mods
+<img src="images/art/distribution.svg" alt="Most mods fetched from their authors' pages; a few carried inside" width="100%">
 
-A `.mrpack` is mostly a **shopping list, not a shipment**. The file records each mod's name, version and hash, and your
-launcher downloads the jar **from its author's own page** when you import it. Nothing of theirs is re-hosted, and a mod
-whose licence forbids redistribution is handled exactly this way for that reason.
+A `.mrpack` is mostly a **shopping list, not a shipment**: it records each mod's name, version and hash, and your
+launcher downloads the jar **from its author's own page** at import. Nothing of theirs is re-hosted, and a mod whose
+licence forbids redistribution is handled exactly this way for that reason. Only jars that cannot be fetched that way
+are carried inside, and every one is licensed to permit it — including Bathyal's own **BathyalGen**. Where a mod could
+not be included on those terms, it was removed rather than carried.
 
-Only a handful of jars that cannot be fetched that way are **carried inside the package**, and every one of them is
-licensed in a way that permits it — including Bathyal's own mod, **BathyalGen**. Where a mod could not be included on
-those terms, it was removed from the pack rather than carried.
+| | | |
+|:-:|---|---|
+| <img src="images/icons/quill.svg" width="32"> | **Resource pack** | **Excalibur** by Matt Dillow (*Maffhew*) — the pack's entire texture identity, carried unaltered under its attribution terms |
+| <img src="images/icons/sun.svg" width="32"> | **Shader** | **Nostalgia** by RRe36 — fetched from its own page, **off by default** |
+| <img src="images/icons/cog.svg" width="32"> | **The project** | AI-assisted throughout, directed by TAS-69 — see [AI Disclosure](AI-Disclosure) |
 
-- **Resource pack:** **Excalibur** by Matt Dillow (*Maffhew*), carried unaltered under its attribution terms.
-- **Shader:** **Nostalgia** by RRe36, fetched from its own page and **off by default**.
+## ◆ Licences
 
-## The project
+| | | |
+|:-:|---|---|
+| <img src="images/icons/cog.svg" width="32"> | **Code, scripts and tooling** | **[MIT](https://github.com/TAS-69/bathyal/blob/main/LICENSE)** |
+| <img src="images/icons/quill.svg" width="32"> | **Creative content** — world, lore, characters, design writing and art | **[All Rights Reserved](https://github.com/TAS-69/bathyal/blob/main/LICENSE-CONTENT)** |
+| <img src="images/icons/general.svg" width="32"> | **Third-party mods, the resource pack and the shader** | Their own licences, per item in CREDITS.md |
 
-**Bathyal is AI-assisted throughout.** Its code — including the custom NeoForge mod, **BathyalGen** — its writing, its
-artwork and its audio were all made with AI in the loop, and selected, edited and integrated by **TAS-69**, who sets
-the project's purpose and creative direction. The textures players see most are the **Excalibur** resource pack, which
-is third-party work and not AI-generated. The full account is in the
-**[AI disclosure](https://github.com/TAS-69/bathyal/blob/main/AI-DISCLOSURE.md)**.
-
-## Licences
-
-The project's own code and its content are licensed separately; see
-**[LICENSE](https://github.com/TAS-69/bathyal/blob/main/LICENSE)** and
-**[LICENSE-CONTENT](https://github.com/TAS-69/bathyal/blob/main/LICENSE-CONTENT)**. Minecraft is Mojang's, and nothing of
-Mojang's is distributed with the pack.
+The project is non-commercial and carries no monetised links. Minecraft is Mojang's; nothing of Mojang's is distributed
+with the pack.

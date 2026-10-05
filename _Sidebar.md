@@ -28,6 +28,7 @@
 - [Quests and Conversation](Quests-and-Conversation)
 
 **Project**
+- [AI Disclosure](AI-Disclosure)
 - [Credits and Licences](Credits-and-Licences)
 - [Download](https://github.com/TAS-69/bathyal/releases)
 - [Repository](https://github.com/TAS-69/bathyal)

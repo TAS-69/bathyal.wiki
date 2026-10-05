@@ -1,66 +1,68 @@
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/banner.svg" alt="Bathyal — a hardcore-survival RPG modpack for Minecraft 1.21.1 · NeoForge" width="100%">
 
-# The Bathyal wiki
+<div align="center">
 
-**Bathyal** is a hardcore-survival RPG modpack for **Minecraft 1.21.1** on **NeoForge**. You arrive with nothing, in
-a large hand-mapped world of three settled lands and a drowned one, and everything — warmth, water, a trade, a
-reputation, a ship — has to be earned. Its society is stratified and prejudiced by design: the race you choose
-changes the price you pay, the work you are offered and how a town greets you.
+**[◈ &nbsp;Download v0.11.18](https://github.com/TAS-69/bathyal/releases)** &nbsp;·&nbsp;
+**[◆ &nbsp;Roadmap](Roadmap)** &nbsp;·&nbsp;
+**[▸ &nbsp;Getting started](Getting-Started)** &nbsp;·&nbsp;
+**[▪ &nbsp;Repository](https://github.com/TAS-69/bathyal)**
 
-> **Alpha.** Bathyal is a work in progress made public so people can look at it. Features are missing, some are
-> stubs, numbers are untuned and worlds will not survive updates. This wiki describes the **current public build,
-> v0.11.18**; the [Roadmap](Roadmap) records what is finished, what has been tested and what remains.
+</div>
 
-> **This wiki is spoiler-free.** It covers the world, its peoples and their recorded history, and how every system
-> works. The story is left for you to play.
+**Bathyal** is a hardcore-survival RPG modpack for Minecraft 1.21.1 on NeoForge. You arrive with nothing, in a large
+hand-mapped world of three settled lands and a drowned one, and everything — warmth, water, a trade, a reputation, a
+ship — has to be earned. Its society is stratified and prejudiced by design: the race you choose changes the price you
+pay, the work you are offered and how a town greets you.
+
+<img src="images/art/facts-home.svg" alt="Six races, twenty-three callings, the skill trees, settlements and quests" width="100%">
+
+> **Alpha · v0.11.18.** Features are missing, numbers are untuned and worlds will not survive updates — the
+> [Roadmap](Roadmap) shows exactly where each system stands. **This wiki is spoiler-free:** it covers the world, its
+> peoples and their recorded history, and how every system works. The story is left for you to play.
 
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/rule.svg" alt="" width="100%">
 
-## Start here
+### The world
 
-| | |
-|---|---|
-| **[Getting Started](Getting-Started)** | Requirements, installing the pack, the creation flow, controls and your first hours. |
-| **[Roadmap](Roadmap)** | The state of every system: implemented, player verified, runtime checked, partial or planned. |
+<p align="center">
+<a href="The-World"><img src="images/art/tile-the-world.svg" width="32%" alt="The World"></a>
+<a href="History-and-Lore"><img src="images/art/tile-history-and-lore.svg" width="32%" alt="History and Lore"></a>
+<a href="Factions-and-Faiths"><img src="images/art/tile-factions-and-faiths.svg" width="32%" alt="Factions and Faiths"></a>
+<a href="Notable-Figures"><img src="images/art/tile-notable-figures.svg" width="32%" alt="Notable Figures"></a>
+<a href="Settlements"><img src="images/art/tile-settlements.svg" width="32%" alt="Settlements"></a>
+<a href="Getting-Started"><img src="images/art/tile-getting-started.svg" width="32%" alt="Getting Started"></a>
+</p>
 
-## The world
+### Your character
 
-| | |
-|---|---|
-| **[The World](The-World)** | Alderyn, Veridia, Suraza and drowned Anthara: geography, climate bands and the sea. |
-| **[History and Lore](History-and-Lore)** | The recorded history of the lands, from the age before to the present order. |
-| **[Factions and Faiths](Factions-and-Faiths)** | The three powers, their churches, the demi-human hearth-faith and how standing works. |
-| **[Notable Figures](Notable-Figures)** | The rulers and officials of the three powers. |
-| **[Settlements](Settlements)** | All 40 settlements, how each culture builds, and what a town offers. |
+<p align="center">
+<a href="Races"><img src="images/art/tile-races.svg" width="32%" alt="Races"></a>
+<a href="Callings"><img src="images/art/tile-callings.svg" width="32%" alt="Callings"></a>
+<a href="Skills-and-Progression"><img src="images/art/tile-skills-and-progression.svg" width="32%" alt="Skills and Progression"></a>
+</p>
 
-## Your character
+### How it plays
 
-| | |
-|---|---|
-| **[Races](Races)** | The six playable peoples — their lore, traits, abilities, climate and the disciplines they learn slowly. |
-| **[Callings](Callings)** | The 23 starting vocations, their kits and what each gives you. |
+<p align="center">
+<a href="Survival"><img src="images/art/tile-survival.svg" width="32%" alt="Survival"></a>
+<a href="Skill-Trees"><img src="images/art/tile-skill-trees.svg" width="32%" alt="Skill Trees"></a>
+<a href="Magic"><img src="images/art/tile-magic.svg" width="32%" alt="Magic"></a>
+<a href="Combat-and-Creatures"><img src="images/art/tile-combat-and-creatures.svg" width="32%" alt="Combat and Creatures"></a>
+<a href="Equipment-and-Materials"><img src="images/art/tile-equipment-and-materials.svg" width="32%" alt="Equipment and Materials"></a>
+<a href="Economy-and-Trade"><img src="images/art/tile-economy-and-trade.svg" width="32%" alt="Economy and Trade"></a>
+<a href="Law-and-Crime"><img src="images/art/tile-law-and-crime.svg" width="32%" alt="Law and Crime"></a>
+<a href="Ships-and-the-Sea"><img src="images/art/tile-ships-and-the-sea.svg" width="32%" alt="Ships and the Sea"></a>
+<a href="Quests-and-Conversation"><img src="images/art/tile-quests-and-conversation.svg" width="32%" alt="Quests and Conversation"></a>
+</p>
 
-## How it plays
+### The project
 
-| | |
-|---|---|
-| **[Survival](Survival)** | Temperature, thirst, injury, seasons, food, water, clothing and what death costs. |
-| **[Skills and Progression](Skills-and-Progression)** | Learning by doing, untrained work, apprenticeships, respecialising and learning rates. |
-| **[Skill Trees](Skill-Trees)** | Every public tree, node by node, and how each one earns experience. |
-| **[Magic](Magic)** | The three public schools: study, grimoires, mana wells, arts and what people think of casters. |
-| **[Combat and Creatures](Combat-and-Creatures)** | The combat overhaul, the creatures that replace vanilla monsters, and settlement defence. |
-| **[Equipment and Materials](Equipment-and-Materials)** | Equipment quality, rolled bonuses and abilities, smiths, and the regional metals and gems. |
-| **[Economy and Trade](Economy-and-Trade)** | Bits, Coins and Crowns, shops, prices, inns and regional travel. |
-| **[Law and Crime](Law-and-Crime)** | Property, theft, stealth, pickpocketing, witnesses, the watch, fines and cells. |
-| **[Ships and the Sea](Ships-and-the-Sea)** | Buying a ship, crews who remember you, refits, sea trade, merchantmen and pirates. |
-| **[Quests and Conversation](Quests-and-Conversation)** | Talking to people, rumours, odd jobs, personal quests and the journal. |
+<p align="center">
+<a href="Roadmap"><img src="images/art/tile-roadmap.svg" width="32%" alt="Roadmap"></a>
+<a href="AI-Disclosure"><img src="images/art/tile-ai-disclosure.svg" width="32%" alt="AI Disclosure"></a>
+<a href="Credits-and-Licences"><img src="images/art/tile-credits-and-licences.svg" width="32%" alt="Credits and Licences"></a>
+</p>
 
-## About the project
+<img src="images/photo/veridia.jpg" alt="The Sylvan Isles" width="100%">
 
-| | |
-|---|---|
-| **[Credits and Licences](Credits-and-Licences)** | The mods, the resource pack and shader, the licences, and how the art and audio were made. |
-
-<sub>Bathyal is developed by TAS-69. Downloads are on
-**[GitHub Releases](https://github.com/TAS-69/bathyal/releases)**; the project page is
-**[TAS-69/bathyal](https://github.com/TAS-69/bathyal)**.</sub>
+<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/footer.svg" alt="The depths remain, and so do the stories." width="100%">

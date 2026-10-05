@@ -1,93 +1,82 @@
-<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/sec-survival.svg" alt="Survival" width="100%">
+<img src="images/art/hero-survival.svg" alt="Survival" width="100%">
 
-# Survival
+Survival is the baseline, not a side system. Warmth, water and injury are always pressing, the seasons move every climate
+band against you — and every threat is telegraphed before it kills.
 
-Survival is the baseline in Bathyal, not a side system. Warmth, water and injury are always pressing, and the seasons
-move every climate band against you. Failure is never silent: every survival threat is telegraphed before it kills.
+<img src="images/photo/farmland.jpg" alt="Farmland at the end of a season" width="100%">
 
-## Temperature
+## ◆ Temperature
 
-Your body temperature is driven by the **biome**, the **season**, the **weather**, the **time of day**, **altitude**,
-nearby sources of **heat or cold**, and what you are **wearing**. Both **hypothermia** — the northern peaks of Alderyn,
-high mountains, winter nights — and **hyperthermia** — Suraza, the volcanic badlands, the summer sun — are lethal. Wet
-clothing makes cold worse.
-
-- **Clothing and armour both count.** Garments and armour are summed together, so armour choice is never thermally
-  neutral: heavy plate in Suraza cooks you, and light clothing in the north freezes you.
-- **Settlements shelter you.** Being inside a settlement softens the weather a little: **10%** in a village, **15%** in
-  a town and **25%** in a city.
-- **Your race helps at home.** Every people has a small heat and cold edge suited to its homeland — see
-  [Races](Races#climate).
-
-## Clothing
-
-Clothing is **required gear**, not decoration, and it is worn in its **own slots** — head, upperwear, legs and feet,
-with aprons, vests and scarves in their own places — **over** your armour rather than instead of it. Right-click a
-garment to put it on.
-
-- Everyday and profession clothing gives a small, material-appropriate warmth or cooling.
-- **Regional climate outfits** — snow, taiga, desert, savanna, jungle and swamp sets — give the most. A full snow or
-  desert outfit gives about **7.5** cold or heat resistance; taiga and savanna about 6; jungle 5; swamp 4.5.
-- Clothes are made in the **Tailoring** tree: ordinary cloth and profession garments, then leather, then the climate
-  sets, then fine attire.
-
-## Thirst and clean water
-
-You have a thirst bar, and **unpurified water can make you ill**. Heat drains thirst fast; Suraza is unforgiving.
-
-- **Waterskin** — made from twigs and leather or rabbit hide.
-- **Fireplace** — a campfire built from twig bundles over pebble piles, within a newcomer's reach.
-- **Boiling** — set a filled waterskin or a water bottle on the fireplace and it comes back as clean water, as full as
-  it went on.
-
-The Start Guide's *Clean Water* page walks through it.
-
-## Food
-
-- **Food spoils.** Fresh food decays over time; raw and spoiled food carries penalties.
-- **Preservation is progression.** Drying and salting turn food into provisions that keep: dried fruit, hardtack,
-  voyage rations, salted and dried meats, and fermented ale do not spoil.
-- **The lands feed you differently.** Regional crops become regional food — heathgrain loaf, roasted redroot, dried
-  duskfruit, Weave tincture, common ale, boiled cactus water and more.
-- **Crops are seasonal.** Out of season they grow slowly. Farmer's Delight adds cooking stations and meals.
-
-## Health, injury and healing
-
-- **No fast regeneration.** Health returns slowly, and only when you are well fed, watered, warm and rested; resting
-  at a bed, campfire or shelter helps. Real healing comes from **medicine** (the Alchemy & Medicine tree) or **Holy**
-  magic.
-- **Injury is localised.** Heavy hits and hard falls can wound particular limbs, cause **bleeding** that continues until
-  bandaged, and hobble you for a while. Effects are temporary and clearly signposted; there is no permanent maiming. A
-  harder injury model is available.
-
-## Seasons
-
-A **96-day year** of twelve sub-seasons, eight days each, about 32 real hours in all; new worlds begin in early spring.
-
-| Land | How the year turns |
+| | |
 |---|---|
-| **Alderyn** | Spring, summer, autumn and winter, with snow and ice in winter. |
-| **Veridia** | Wet and dry seasons — the monsoon — and never snow. |
-| **Suraza** | Wet and dry seasons, with cooler winter months. |
-| **The open sea** | Untouched by the seasons. |
+| <img src="images/icons/mountain.svg" width="28"> **What drives it** | Biome, season, weather, time of day, altitude, nearby heat and cold, and what you wear. |
+| <img src="images/icons/snow.svg" width="28"> **Hypothermia** | The northern peaks, high mountains, winter nights — wet clothing makes it worse. |
+| <img src="images/icons/flame.svg" width="28"> **Hyperthermia** | Suraza, the volcanic badlands, the summer sun. |
+| <img src="images/icons/guard.svg" width="28"> **Armour counts too** | Clothing and armour are summed: plate in Suraza cooks you; light clothes in the north freeze you. |
+| <img src="images/icons/figure.svg" width="28"> **Your people** | Every race has a small edge at home — see [Races](Races#climate). |
 
-## Death
+<img src="images/art/shelter.svg" alt="Settlements soften the weather: village 10%, town 15%, city 25%" width="100%">
 
-Death is **not permanent**, but it is costly, and how costly is **your choice**. At character creation you sign the
-**Death Contract** — **Easy**, **Normal** or **Hard** — for this character alone. It cannot be changed afterwards.
+## ◆ Clothing
 
-When you die, your belongings stay in a **grave** where you fell.
+Clothing is **required gear**, worn in its **own slots** — head, upperwear, legs and feet, with aprons, vests and scarves
+in their own places — **over** your armour. Right-click a garment to put it on.
 
-| Contract | Your belongings | Learning rate |
-|---|---|---|
-| **Easy** | The grave keeps them **indefinitely**. | ×1.10 |
-| **Normal** | Recover them within **15 minutes**, or they are gone. | ×1.05 |
-| **Hard** | Safe for **5 minutes**, then they **decay** progressively; nothing is left by 15 minutes. | ×1.00 |
+| Outfit | Warmth or cooling |
+|---|---|
+| <img src="images/icons/snow.svg" width="20"> Full snow or desert set | about **7.5** |
+| <img src="images/icons/lumber.svg" width="20"> Taiga or savanna set | about **6** |
+| <img src="images/icons/leaf.svg" width="20"> Jungle set | **5** |
+| <img src="images/icons/drop.svg" width="20"> Swamp set | **4.5** |
+| <img src="images/icons/tailor.svg" width="20"> Everyday and profession clothing | a little, by material |
 
-- **Bits:** death costs **5 Bits plus 1.5%** of your purse, left in the grave as *Lost Bits* that are returned when you
-  recover it.
-- **Kept on death:** your skill-tree progress, your quest log and your faction standing. **Local** standing with a
-  settlement is not kept.
+Clothes are made in the **Tailoring** tree: cloth and profession garments, then leather, then the climate sets, then
+fine attire.
 
-The learning rate is a straight multiplier on all the skill-tree experience you earn: an easier contract makes the
-world safer to fail in, and it also makes you learn a little faster.
+## ◆ Thirst and clean water
+
+<img src="images/art/water.svg" alt="Waterskin, fireplace, boil" width="100%">
+
+You have a thirst bar, and **unpurified water can make you ill**. Heat drains it fast. A **waterskin** (twigs and leather
+or rabbit hide) and a **fireplace** (twig bundles over pebble piles) are within any newcomer's reach: set a filled
+waterskin or bottle on the fire and it comes back clean, as full as it went on.
+
+## ◆ Food
+
+<img src="images/photo/provisions.png" alt="Regional food and provisions that keep" width="100%">
+
+- **Food spoils**; raw and spoiled food carry penalties.
+- **Preservation is progression** — drying and salting make provisions that keep: hardtack, voyage rations, salted and
+  dried meat and fish, dried fruit, fermented ale.
+- **Each land feeds you differently** — heathgrain, redroot, duskfruit, cactus water and more.
+- **Crops are seasonal**; out of season they grow slowly.
+
+## ◆ Health, injury and healing
+
+| | |
+|---|---|
+| <img src="images/icons/heart.svg" width="28"> **No fast regeneration** | Health returns slowly, and only when you are fed, watered, warm and rested. Real healing is **medicine** or **Holy** magic. |
+| <img src="images/icons/drop.svg" width="28"> **Localised injury** | Heavy hits and falls wound particular limbs; **bleeding** continues until bandaged. Temporary, signposted — never permanent. |
+
+## ◆ Seasons
+
+<p align="center"><img src="images/art/seasons.svg" alt="The 96-day year" width="62%"></p>
+
+Twelve sub-seasons of eight days make a **96-day year**, about 32 real hours. **Alderyn** turns through spring, summer,
+autumn and a snowy winter; **Veridia** and **Suraza** keep a **wet season** from winter to spring and a **dry season**
+from summer to autumn, and never snow. The open sea is untouched by seasons.
+
+## ◆ Death
+
+Death is **not permanent** — it is costly, and how costly is your choice. At character creation you sign the **Death
+Contract** for this character alone; it cannot be changed. Your belongings stay in a **grave** where you fell:
+
+<img src="images/art/death-contract.svg" alt="Easy keeps the grave, Normal clears it at 15 minutes, Hard decays from 5 minutes" width="100%">
+
+<img src="images/art/learning.svg" alt="Easy +10%, Normal +5%, Hard +0% skill experience" width="100%">
+
+| | |
+|---|---|
+| <img src="images/icons/coin.svg" width="28"> **Bits** | Death costs **5 Bits + 1.5%** of your purse, left in the grave as *Lost Bits* and returned when you recover it. |
+| <img src="images/icons/tree.svg" width="28"> **Kept** | Your skill progress, quest log and faction standing. |
+| <img src="images/icons/tower.svg" width="28"> **Lost** | Your local standing with a settlement. |

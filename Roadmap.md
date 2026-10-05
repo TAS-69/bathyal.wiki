@@ -1,75 +1,62 @@
-<img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/sec-build.svg" alt="Bathyal development roadmap" width="100%">
+<img src="images/art/hero-roadmap.svg" alt="Roadmap" width="100%">
 
-# Roadmap
+Bathyal is an alpha. This page follows every public build and shows what is built, what has been tested and what is
+still to come. There is no promised release schedule.
 
-Bathyal is an alpha project. This page is updated with public builds and records implementation, verification,
-balance and remaining work. It moved here from the repository's `ROADMAP.md` on 5 October 2026. Features can be implemented while their wider playthrough or multiplayer tests remain
-unfinished. There is no promised release schedule.
+**Current public build:** [v0.11.18](https://github.com/TAS-69/bathyal/releases/tag/v0.11.18) · **Last updated:**
+5 October 2026
 
-**Current public build:** [v0.11.18](https://github.com/TAS-69/bathyal/releases/tag/v0.11.18) · **Last updated:** 5 October 2026
+<img src="images/art/roadmap-summary.svg" alt="How many areas are implemented or partial, and how many are tested" width="100%">
 
-| Status | Meaning |
-|---|---|
-| **Implemented** | The current system exists in code and content. |
-| **Player verified** | Its main path has been exercised by the creator in the running pack; later changes can need retesting. |
-| **Runtime checked** | A controlled native game test passed; this is narrower than a complete pack playthrough. |
-| **Partial** | Useful parts exist; content, integration or acceptance remains. |
-| **Planned** | Approved direction without a complete implementation. |
-| **Potential** | An idea under consideration, not a promise. |
+<img src="images/art/roadmap-board.svg" alt="Every area of the pack at a glance" width="100%">
 
-## Current feature sets
+### Reading the status
 
-| Area | Current state and evidence | Balance, polish and remaining acceptance |
-|---|---|---|
-| **World generation** | **Implemented; core player verified.** A fixed multi-layer map system builds continents, climate bands, coasts and regional terrain. | Full-world generation performance and the long-term world/update policy. |
-| **Settlements and roads** | **Implemented; latest layouts runtime checked.** Forty settlements use regional structure variants, furnished interiors, civic amenities, accessible farms and full-height diagonal gatehouses. Controlled entrance, wall and support samples pass. | Review the latest tree-court grading, keep placement, wall alignment and interiors in a fresh world. Older player verification predates the overhaul; rare generation faults and visual polish remain. |
-| **Harbours** | **Implemented; three updated port routes runtime checked.** Continuous street-to-pier approaches, port buildings, cargo and services are present. | Check the other ports, coastal terrain variations and busy port activity. |
-| **Survival** | **Implemented; core player verified.** Thirst, temperature, injury, seasons, clothing, healing limits, death costs and graves form the baseline. | Campaign pacing, accessibility and climate balance with mixed clothing/armour. |
-| **Food, preservation and alchemy** | **Partial.** Regional ingredients, spoilage, preservation, drinks and useful alchemical products are wired. | Full recipe/effect playthrough, scarcity, prices and survival-loop pacing. |
-| **Character creation and races** | **Implemented; core player verified.** Six races, adaptive starting regions, callings and difficulty contracts are active. | Long-run discipline and climate balance; presentation polish. |
-| **Skills and progression** | **Implemented; catalogue and selected paths runtime checked.** Twenty-five activity-driven trees, exclusive forks and gates remain. Untrained work is allowed at a cost — three times slower, a quarter of the yield (7% without the proper tool or weapon) and half the experience — and each gate node states that cost. A calling grants its tree's first node, not its trade nodes. The installed server registry has 3,139 blocks and 5,386 items categorised, with zero unknown entries. Hay uses Farming. | Check individual material tiers, third-party crafting/automation and acquisition exploits. Catalogue coverage is not proof that every mod interaction is balanced or tested. |
-| **Training and respecialisation** | **Implemented; connected transactions runtime checked.** Paid apprenticeships, staged craft work and costly discipline resets are available. Unavailable actions explain their requirements. | Prices, materials, XP and reward pacing during normal survival. |
-| **Equipment and materials** | **Partial; equipment quality implemented.** Every tool, weapon and armour piece receives a quality tier when obtained, with bonuses rolled individually from a stat catalogue — some of them flaws — and rare abilities at the top grades. Nothing needs activating; reforging and salvage at a smith are optional. All sixteen custom metal armour pieces provide temperature resistance. | Quality legibility and balance in normal play; prices, drop pools and endgame ceilings; armour appearance and climate balance; stronger advanced-material mechanics. |
-| **Combat** | **Implemented; core player verified.** Faster exchanges, positioning, aerial/rear attacks, precise guards, rolls and weapon movesets coexist. | Boss-by-boss tuning, encounter pacing and accessibility while retaining the skill ceiling. |
-| **Magic** | **Partial; core public-school play player verified.** Three schools support study, spell progression, mana, reagents, arts and social reactions. | Visual spectacle, crafted foci and wider casting-mod coverage. |
-| **Society and trade** | **Implemented; selected transactions runtime checked.** Regional populations, personal/local standing, stock, scarcity pricing, resale limits and private trade remain. Guards offer talk, bribes and pickpocket interactions, without trade. | Long economic balance runs, service prices and personal-relationship responses. Bribes affect settlement standing, not individual regard. |
-| **Law and stealth** | **Implemented; recent witness/LOS scenarios runtime checked.** Shop proprietors and watch can witness theft. Cover and viewing direction affect detection; undetected crouched players do not draw passive gaze. The crouched eye replaces the crosshair. Only a settlement's own buildings, fields, streets and walls count as property, and only animals in its fields and barns as livestock. | Crowded settlements, darkness, skill upgrades, pursuit and multiplayer edge cases. |
-| **Travel and services** | **Implemented; core player verification and transaction checks.** Regional transport, mounts, inns, shipwrights and refits use the same economy. | Further pet/mount progression verification, prices and local polish. |
-| **Quests and dialogue** | **Partial; navigation and tracking runtime checked.** The custom interface uses two-column choices, Back navigation, disabled-action reasons and a closer shoulder camera with temporary interaction holds. Journal clicks toggle up to three compact tracked quests; current main/character world markers stay blue/purple. Job icons gain a silhouette-shaped yellow offer glow. | Full quest-chain playthroughs, adaptive-location cases, remaining character content and relationships. Latest offer-outline appearance awaits player confirmation. NarrativeCraft remains available for optional scripted scenes. |
-| **Ships and crews** | **Implemented; controlled sailing/fleet checks pass.** Merchants, pirates, patrols, crews, trading and unloaded fleet travel remain. Navigation, target priority and sail/cannon stability have received repairs. | Long voyages, narrow channels, live obstacles, multiple competing ships, combat and wages. Controlled tests do not establish universally optimal or collision-free travel. |
-| **Residents and appearance** | **Implemented with partial cast acceptance.** Full names, separate trade badges, race/region naming, outfit repairs, lighting and home/work/rest routines are present. Controlled identity and sleep/wake checks pass. | Remaining named cast placement, portrait likeness, voice matching, all occupation badges and complete daily cycles in the full client. |
-| **Performance** | **Partial; measured improvements in a controlled runtime comparison.** Ship route planning, hull/traffic scans, home/bed path work and appearance-cache churn were reduced while retaining their features. | Whole-pack client/shader stress, new chunks, dense towns, busy seas, item cleanup and multiplayer profiling. No universal FPS or stutter-free claim. |
-| **Discovery and presentation** | **Implemented; core player verified.** Compass/atlas markers, settlement aerial reveals, regional music, menus and creation presentation remain. | Remaining third-party screens, tooltips, resolutions and UI polish. |
-| **Packaging and safeguards** | **Implemented; both flavours build and integrity checks pass.** Public world-creation and item-give restrictions remain enabled; the public release contains only that flavour. | Clean-install/update-path/multiplayer distribution acceptance is lower priority during alpha. |
+| Built | | Tested | |
+|---|---|---|---|
+| <img src="images/status/implemented.svg" height="24"> | The system exists in code and content. | <img src="images/status/player.svg" height="24"> | Its main path has been played through by the creator in the running pack. |
+| <img src="images/status/partial.svg" height="24"> | Useful parts exist; content, integration or acceptance remains. | <img src="images/status/runtime.svg" height="24"> | A controlled game test passed; narrower than a full playthrough. |
+| | | <img src="images/status/none.svg" height="24"> | Built, but not yet run in a client. |
 
-## Next work
+## ◆ Every area
 
-1. Confirm the latest UI, offer-icon outline, tracking, theft/stealth and armour changes in the full client.
-2. Review the latest settlement overhaul in fresh worlds and record precise locations for remaining terrain or access faults.
-3. Complete and balance food, preservation and alchemy as one survival loop.
-4. Validate cross-mod progression gates, advanced materials, rarity/reforging and endgame equipment.
-5. Profile busy settlements, seas and new-chunk travel; reproduce ship problems before further tuning.
-6. Play linked quest chains end to end, including adaptive starts, and complete remaining character interactions.
-7. Deepen relationships and faction play, then perform broader survival-to-endgame balance runs.
-8. Establish world/update policy and complete multiplayer, clean-install and distribution acceptance later in alpha.
+| Area | Status | There now | Still to do |
+|---|---|---|---|
+| <img src="images/icons/mountain.svg" width="26"> **[World generation](The-World)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/player.svg" height="22"> | Fixed layered-map world: continents, climate bands, coasts, regional terrain. | Full-world generation performance; a long-term world update policy. |
+| <img src="images/icons/tower.svg" width="26"> **[Settlements and roads](Settlements)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/runtime.svg" height="22"> | 40 settlements in regional styles, furnished interiors, walkable walls and gatehouses, farms. | Fresh-world review of the latest layouts; rare generation faults; visual polish. |
+| <img src="images/icons/harbourmaster.svg" width="26"> **[Harbours](Settlements)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/runtime.svg" height="22"> | Street-to-pier approaches, port buildings, cargo and harbour services. | The remaining ports, coastal variations and busy port activity. |
+| <img src="images/icons/fire.svg" width="26"> **[Survival](Survival)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/player.svg" height="22"> | Thirst, temperature, injury, seasons, clothing, slow healing, death costs and graves. | Campaign pacing, accessibility, climate balance with mixed clothing. |
+| <img src="images/icons/flask.svg" width="26"> **[Food, preservation, alchemy](Survival)** | <img src="images/status/partial.svg" height="22"><br><img src="images/status/none.svg" height="22"> | Regional ingredients, spoilage, preservation, drinks and alchemical products. | A full recipe and effect playthrough; scarcity, prices and pacing. |
+| <img src="images/icons/figure.svg" width="26"> **[Character creation and races](Races)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/player.svg" height="22"> | Six races, appearance, callings, starting regions and the Death Contract. | Long-run discipline and climate balance; presentation polish. |
+| <img src="images/icons/tree.svg" width="26"> **[Skills and progression](Skills-and-Progression)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/runtime.svg" height="22"> | 25 trees, exclusive forks, gates with stated untrained costs, every block and item catalogued. | Material tiers, third-party crafting and automation, acquisition exploits. |
+| <img src="images/icons/scroll.svg" width="26"> **[Training and respecialising](Skills-and-Progression)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/runtime.svg" height="22"> | Paid apprenticeships, staged craft work and costly respecialising. | Prices, materials, experience and reward pacing in normal play. |
+| <img src="images/icons/gem.svg" width="26"> **[Equipment and materials](Equipment-and-Materials)** | <img src="images/status/partial.svg" height="22"><br><img src="images/status/none.svg" height="22"> | Per-piece quality, individually rolled bonuses and abilities, smiths, regional metals. | Client testing; legibility; prices, drop pools, endgame ceilings; material effects. |
+| <img src="images/icons/swords.svg" width="26"> **[Combat](Combat-and-Creatures)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/player.svg" height="22"> | Movesets, dodges, rear and aerial attacks, the perfect guard, shorter fights. | Boss-by-boss tuning and encounter pacing, keeping the skill ceiling. |
+| <img src="images/icons/arcane.svg" width="26"> **[Magic](Magic)** | <img src="images/status/partial.svg" height="22"><br><img src="images/status/player.svg" height="22"> | Three schools: study, spellbooks, grimoires, mana wells, arts and social reactions. | Visual spectacle, crafted foci, wider casting-mod coverage. |
+| <img src="images/icons/coin.svg" width="26"> **[Society and trade](Economy-and-Trade)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/runtime.svg" height="22"> | Regional populations, three-way standing, daily stock, scarcity pricing, private trade. | Long economic balance runs; service prices; personal-relationship responses. |
+| <img src="images/icons/scales.svg" width="26"> **[Law and stealth](Law-and-Crime)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/runtime.svg" height="22"> | Witnesses, line of sight, the stealth eye, property and livestock rules, arrest and cells. | Crowded towns, darkness, pursuit and multiplayer edge cases. |
+| <img src="images/icons/carter.svg" width="26"> **[Travel and services](Economy-and-Trade)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/player.svg" height="22"> | Regional passage, mounts, inns, shipwrights and refits on one economy. | Companion and mount progression checks; prices; local polish. |
+| <img src="images/icons/story.svg" width="26"> **[Quests and dialogue](Quests-and-Conversation)** | <img src="images/status/partial.svg" height="22"><br><img src="images/status/runtime.svg" height="22"> | Dialogue cards, Back navigation, reasons for unavailable actions, three tracked quests. | Full quest-chain playthroughs; remaining character content and relationships. |
+| <img src="images/icons/sailor.svg" width="26"> **[Ships and crews](Ships-and-the-Sea)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/runtime.svg" height="22"> | Merchantmen, pirates, patrols, crews, sea trade and fleets that sail unwatched. | Long voyages, narrow channels, many-ship combat, wages. |
+| <img src="images/icons/general.svg" width="26"> **[Residents and appearance](Settlements)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/runtime.svg" height="22"> | Full names, trade badges, regional peoples, outfits and daily routines. | Remaining named cast, voice matching and complete daily cycles in the client. |
+| <img src="images/icons/cog.svg" width="26"> **Performance** | <img src="images/status/partial.svg" height="22"><br><img src="images/status/runtime.svg" height="22"> | Ship routing, traffic scans, path work and appearance caches made cheaper. | Whole-pack stress: shaders, new chunks, dense towns, busy seas, multiplayer. |
+| <img src="images/icons/compass.svg" width="26"> **[Discovery and presentation](Settlements)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/player.svg" height="22"> | Map markers, settlement reveals, regional music, menus and creation screens. | Remaining third-party screens, tooltips, resolutions and UI polish. |
+| <img src="images/icons/key.svg" width="26"> **[Packaging and safeguards](Getting-Started)** | <img src="images/status/implemented.svg" height="22"><br><img src="images/status/runtime.svg" height="22"> | Two package flavours; locked world creation and item cheating in the public build. | Clean-install, update-path and multiplayer acceptance, later in the alpha. |
 
-## Planned systems
+## ◆ Next
 
-- A balanced equipment-quality economy tied to Bathyal materials — prices, drop pools and endgame ceilings.
-- Stronger individual identities and endgame uses for advanced equipment.
-- Deeper personal relationships and optional romance.
-- Playable faction conflicts, treaties and political consequences.
-- More authored dungeons, regional encounters and exploration hazards.
-- Player ship capture, re-helming and late-game airships.
-- A regional dust-storm cycle in Suraza.
-- A stable world-update policy once the alpha format settles.
+<img src="images/art/roadmap-next.svg" alt="The next four pieces of work" width="100%">
 
-## Potential additions
+<img src="images/art/roadmap-next-2.svg" alt="The four after that" width="100%">
 
-These remain proposals and may change or be dropped:
+## ◆ Planned <img src="images/status/planned.svg" height="22">
 
-- Apprenticeships for selected non-craft disciplines.
-- A larger tavern loop joining brewing, music, performance and social benefits.
-- More settlement-specific services, local events and ambient work routines.
+<img src="images/art/roadmap-planned.svg" alt="Planned systems" width="100%">
+
+## ◆ Potential <img src="images/status/potential.svg" height="22">
+
+Ideas under consideration, not promises — they may change or be dropped:
+
+<img src="images/art/roadmap-potential.svg" alt="Potential additions" width="100%">
 
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/footer.svg" alt="The depths remain, and so do the stories." width="100%">
