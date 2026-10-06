@@ -46,6 +46,26 @@ Each school has a node that makes **mana return twice as fast** in its own eleme
 | <img src="images/icons/flame.svg" width="30"> | Molten weapon · quake landing · forge temper · flame aura · warforge mending · ember shell |
 | <img src="images/icons/sun.svg" width="30"> | Blessing cleanse · sanctuary ward · radiant blade · consecration · beacon shield · martyr's share |
 
+## ◆ Foci
+
+<img src="images/photo/foci.png" alt="Four tiers of focus for each school" width="100%">
+
+A **focus** is crafted and worn in its own slot. Each school has four, each needing the rank of training it serves; three
+more — amethyst, quartz and lapis — help any caster. A focus adds its school's **spell power and mana**, and from the
+second tier it **channels**: strong spells of its school no longer need their reagent while it is worn.
+
+## ◆ Seeing a spell cast
+
+Every working of a school is **visible**: a sigil ring turns at the caster's feet in the school's colours — leaf-green
+and gold, ember-red, white-gold — with motes rising through it. Rare spells add a second ring and a column of light;
+legendary ones send a shockwave out across the ground and a beam into the sky. Arts flare as they fire.
+
+## ◆ Ars Nouveau
+
+Spells written in **Ars Nouveau** books count as well. A spell belongs to the school most of its glyphs do — fire to the
+Forge; earth, water, air and conjuration to the Weave; warding and healing to the Light — needs that school's root,
+trains it, and is judged by onlookers like any other spell.
+
 ## ◆ Legendary spells and catalysts
 
 **Legendary** spells also spend a **catalyst** from the school's homeland:

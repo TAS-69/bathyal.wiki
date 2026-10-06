@@ -20,7 +20,8 @@ band against you — and every threat is telegraphed before it kills.
 ## ◆ Clothing
 
 Clothing is **required gear**, worn in its **own slots** — head, upperwear, legs and feet, with aprons, vests and scarves
-in their own places — **over** your armour. Right-click a garment to put it on.
+in their own places — **over** your armour. Right-click a garment to put it on, or use the **Clothing** tab of the
+character window, which shows every slot and what you carry that can be worn.
 
 | Outfit | Warmth or cooling |
 |---|---|
@@ -33,6 +34,30 @@ in their own places — **over** your armour. Right-click a garment to put it on
 Clothes are made in the **Tailoring** tree: cloth and profession garments, then leather, then the climate sets, then
 fine attire.
 
+### Everyday wear
+
+<img src="images/photo/wardrobe.png" alt="Everyday clothes from each land, and rings and fine things" width="100%">
+
+Beyond the climate sets there are **328 everyday pieces** in **55 kinds** — caps, hoods, turbans and
+veils; shirts, tunics, blouses, kaftans and dresses; vests, coats, robes and aprons; cloaks and mantles; gloves and
+bracers; belts and sashes; trousers, skirts and kilts; socks, stockings and leg wraps; shoes, boots and sandals; and rings,
+bangles, necklaces, torcs and circlets in copper, iron, gold and the regional metals, some set with stones. Each land
+makes them in its own cloth and dyes, they layer on the body in the right order, and each gives the warmth or cool its
+material and coverage deserve. Wear **four pieces of one style** in different places and they count as an outfit:
+
+| Style | |
+|---|---|
+| **Alderyn Woollens** | Layered wool for a northern winter. |
+| **Northern Furs** | Hide and fur, the way the far north dresses. |
+| **Alderyn Linens** | A burgher’s Sunday clothes. |
+| **Veridian Silks** | Island silk: light, bright and expensive. |
+| **Veridian Cottons** | Loose cotton for wet heat. |
+| **Surazan Linens** | Shade you can wear. |
+| **Surazan Leathers** | Caravan leathers, sand-scoured. |
+| **Surazan Court Silks** | Dressed for a palace audience. |
+
+Clothiers carry their own land's range.
+
 ## ◆ Thirst and clean water
 
 <img src="images/art/water.svg" alt="Waterskin, fireplace, boil" width="100%">
@@ -43,13 +68,45 @@ waterskin or bottle on the fire and it comes back clean, as full as it went on.
 
 ## ◆ Food
 
-<img src="images/photo/provisions.png" alt="Regional food and provisions that keep" width="100%">
+<img src="images/photo/provisions.png" alt="Breads, pot dishes, preserves, drinks, brews and alchemy" width="100%">
 
-- **Food spoils**; raw and spoiled food carry penalties.
-- **Preservation is progression** — drying and salting make provisions that keep: hardtack, voyage rations, salted and
-  dried meat and fish, dried fruit, fermented ale.
-- **Each land feeds you differently** — heathgrain, redroot, duskfruit, cactus water and more.
-- **Crops are seasonal**; out of season they grow slowly.
+There are **156 foods**, **27 drinks**, **42 brews and spirits** and **90
+alchemical products**, and each tooltip says exactly what it does: how filling it is, its effects and how long they
+last, whether it quenches thirst, warms or cools you, how strong a drink it is, and how long it keeps.
+
+- **Food spoils** on its own clock — fresh produce and dairy quickly, cooked dishes in a few days, salted goods in weeks.
+  Smoked, dried, pickled, candied and jarred food, hard cheese, hardtack and rations **never spoil**. A barrel is a cool
+  cellar: food stored in one spoils more slowly.
+- **Preservation is progression** — salting and smoking, pickling in brine and vinegar, jams and candied fruit, cheese
+  that ripens on the shelf, rations for the road.
+- **Hot food and drink warm you, cool ones cool you** — a chowder in the north, a cooler or salted soured milk at
+  noon in the desert.
+- **Feasts** fill you for a long while and grant their land's blessings.
+
+### Each land grows its own
+
+<img src="images/photo/crops.png" alt="The eighteen regional crops" width="100%">
+
+**18 regional crops**, six to a land. Each grows **wild in its homeland**, sometimes falls from the grass there
+as seed, and can be planted on farmland (the desert's crops take sand). Local food is **cheap at home and scarce
+abroad**: a provisioner stocks its own land's fare, plus a few keeping goods from elsewhere at an import price;
+perishable food from other lands never reaches it.
+
+### Brewing
+
+Brewing is slow on purpose. Make a **wort**, **must** or **mash** in the cooking pot and leave it — it **ferments by
+itself** into ale, stout, mead, cider, wine, rice wine, millet beer or pulque. Wines go on ageing into finer vintages;
+forgotten cider and cheap wine sour into vinegar. Ales and wines **distil** in the pot into whisky, brandy, rum, arak,
+mezcal and aquavit, and spirits make liqueurs, toddies, grog and mulled wine. Drink adds up: tipsy dulls aches, drunk
+makes the room sway, very drunk staggers you — and coming down from that leaves a hangover. Headache powder and
+smelling salts clear the head.
+
+### Alchemy
+
+Alchemists distil **aqua vitae** and draw essences from regional plants — moonbloom, sandthistle, thornsage, emberroot —
+into remedies, antidotes and salves, warming and cooling draughts, tonics for stamina, courage and sight, and from
+the Physician on, vitality elixirs, restoratives and the costly panacea. Glowstone makes an elixir **potent**, redstone
+makes it **lasting**.
 
 ## ◆ Health, injury and healing
 
@@ -57,6 +114,7 @@ waterskin or bottle on the fire and it comes back clean, as full as it went on.
 |---|---|
 | <img src="images/icons/heart.svg" width="28"> **No fast regeneration** | Health returns slowly, and only when you are fed, watered, warm and rested. Real healing is **medicine** or **Holy** magic. |
 | <img src="images/icons/drop.svg" width="28"> **Localised injury** | Heavy hits and falls wound particular limbs; **bleeding** continues until bandaged. Temporary, signposted — never permanent. |
+| <img src="images/icons/figure.svg" width="28"> **The Health tab** | Press **H**: the figure colours each wounded limb — yellow, orange, red, deep red as it empties, outlined in cyan while it heals. Pick a limb and a remedy you carry and **Apply**: bandages and plasters treat that limb and spend spare charges on your worst other wounds; remedies are taken whole. |
 
 ## ◆ Seasons
 

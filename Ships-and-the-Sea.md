@@ -42,7 +42,7 @@ sea, and a **bond** that is their morale.
 
 Bond rises with long voyages, victories, bonuses and wages paid on the day, and falls when hands are lost, wages missed
 or a ship goes down under them. **Wages** are billed daily from your Bits; **three days owed** and the unhappiest hands
-desert. **The ship's books survive the ship, the shore and your death** — open them on **K**.
+desert. **The ship's books survive the ship, the shore and your death** — open them on **U**.
 
 ### Crew routes
 

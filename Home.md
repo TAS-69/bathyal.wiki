@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**[◈ &nbsp;Download v0.11.18](https://github.com/TAS-69/bathyal/releases)** &nbsp;·&nbsp;
+**[◈ &nbsp;Download v0.11.22](https://github.com/TAS-69/bathyal/releases)** &nbsp;·&nbsp;
 **[◆ &nbsp;Roadmap](Roadmap)** &nbsp;·&nbsp;
 **[▸ &nbsp;Getting started](Getting-Started)** &nbsp;·&nbsp;
 **[▪ &nbsp;Repository](https://github.com/TAS-69/bathyal)**
@@ -16,7 +16,7 @@ pay, the work you are offered and how a town greets you.
 
 <img src="images/art/facts-home.svg" alt="Six races, twenty-three callings, the skill trees, settlements and quests" width="100%">
 
-> **Alpha · v0.11.18.** Features are missing, numbers are untuned and worlds will not survive updates — the
+> **Alpha · v0.11.22.** Features are missing, numbers are untuned and worlds will not survive updates — the
 > [Roadmap](Roadmap) shows exactly where each system stands. **This wiki is spoiler-free:** it covers the world, its
 > peoples and their recorded history, and how every system works. The story is left for you to play.
 

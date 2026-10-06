@@ -51,8 +51,11 @@ kit and your race's starting Bits. A Drakara always begins in Suraza.
 
 <img src="images/art/controls.svg" alt="Bathyal's keys" width="100%">
 
-The inventory also has three Bathyal tabs — the **Start Guide**, the **Wallet** and the **Journal**. All keys can be
-rebound under *Options → Controls*.
+The inventory key opens the **character window**: Health, Clothing, Inventory, Journal, Wallet and the **Start Guide**
+as tabs along its top. The skill trees (**K**) are sorted into five kinds with an overview of every tree. The dodge
+roll is on **Left Control**, and Iron's Spells' spell-bar modifier on **Caps Lock**. On first start the pack sorts out
+every key two mods would otherwise share, so no key does two things. All keys can be rebound under
+*Options → Controls*.
 
 ## ◆ Your first hours
 

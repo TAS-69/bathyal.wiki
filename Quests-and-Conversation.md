@@ -23,6 +23,6 @@ speakers changing, and objectives written as what you mean to do next rather tha
 
 ## ◆ The journal
 
-<img src="images/icons/scroll.svg" width="30" align="left"> The **Journal** (**J**, or its inventory tab) holds your quests
+<img src="images/icons/scroll.svg" width="30" align="left"> The **Journal** (**J**, or its tab in the character window) holds your quests
 and objectives. **Click a quest title to track it**: up to **three** are shown in a compact sidebar with their distance,
 and the current story is marked in the world. Your quest log survives death.

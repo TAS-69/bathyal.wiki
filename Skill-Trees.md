@@ -6,6 +6,14 @@ point to spend in that tree. The rules — untrained work, apprenticeships, resp
 
 <img src="images/art/trees-overview.svg" alt="The skill trees in five groups" width="100%">
 
+### In the game
+
+Press **K**. The first tab is an **overview** of every tree — its level, how close the next is, and any points waiting
+— and the next five are the kinds below. A kind lists its trees down the side; the tree itself can be dragged and
+zoomed, and every node says what it does when you point at it. Nodes are **gold** once learnt, **cyan** when you can
+learn them now, pale when they need more points, dark until a joined node is learnt, and **red** once a choice has
+closed them.
+
 ### How to read a tree
 
 | | |
@@ -124,12 +132,12 @@ point to spend in that tree. The rules — untrained work, apprenticeships, resp
 
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
-**Experience from:** Rare flora (+5) · Flowers (+2) · Berries, vines, mushrooms & lichen (+2)
+**Experience from:** Rare flora (+5) · Flowers (+2) · Berries, vines, mushrooms & lichen (+2) · Wild regional plants (+2)
 
 | Node | Does |
 |---|---|
-| **Gatherer** | Gather wild food at full pace and yield — berries, vines and apples. +0.1 Fortune. Untrained: 3× slower, ¼ of the yield, ½ the XP, and you cannot tend the plants. |
-| **Green Eye** | Know a reagent when you see one, and gather it at full pace and yield — mushrooms, glow lichen, glow berries. Untrained: 3× slower, ¼ of the yield, ½ the XP, and you cannot tend the plants. |
+| **Gatherer** | Gather wild food at full pace and yield — berries, vines, apples, and the wild crops of each land. +0.1 Fortune. Untrained: 3× slower, ¼ of the yield, ½ the XP, and you cannot tend the plants. |
+| **Green Eye** | Know a reagent when you see one, and gather it at full pace and yield — mushrooms, glow lichen, glow berries, and wild thornsage, moonbloom, starpepper, sandthistle, scorchweed and emberroot. Untrained: 3× slower, ¼ of the yield, ½ the XP, and you cannot tend the plants. |
 | **Field Dressing** | Bonus seeds and cuttings. +0.2 Fortune. |
 | **Wildcraft** | Gather rare reagents at full pace and yield — wither rose, torchflower, pitcher plant, spore blossom, nether fungi. Untrained: 3× slower, ¼ of the yield, ½ the XP, and you cannot tend the plants. |
 | **Forager's Sense** | Ability: useful flora stands out to your eye. |
@@ -171,11 +179,11 @@ point to spend in that tree. The rules — untrained work, apprenticeships, resp
 
 **39 nodes** — 13 trade nodes, shown below in the order the tree opens them, and 26 small steps between them.
 
-**Experience from:** Grass & ferns (seeds) (+1) · Ripe wheat, carrots, potatoes, beetroot (+2) · Ripe nether wart, cocoa, pitcher pods (+4)
+**Experience from:** Grass & ferns (seeds) (+1) · Ripe wheat, carrots, potatoes, beetroot (+2) · Ripe nether wart, cocoa, pitcher pods (+4) · Ripe regional crops (+2)
 
 | Node | Does |
 |---|---|
-| **Farmhand** | Soil, seed and season — tend and harvest wheat, carrots, potatoes and beetroot at full yield. +0.1 Fortune. Untrained: 3× slower, ¼ of the yield, ½ the XP, and you cannot tend the crops. |
+| **Farmhand** | Soil, seed and season — tend and harvest wheat, carrots, potatoes, beetroot and each land's regional crops at full yield. +0.1 Fortune. Untrained: 3× slower, ¼ of the yield, ½ the XP, and you cannot tend the crops. |
 | **Tiller** | Tend and harvest field crops at full yield — melons, pumpkins and sugar cane. Untrained: 3× slower, ¼ of the yield, ½ the XP, and you cannot tend the crops. |
 | **Green Thumb** | Crops around you grow faster. |
 | **Herder** | Breed, feed, milk and shear livestock, and gather every egg. Untrained: livestock shies away from you, and 3 eggs in 4 crack in your hands. |
@@ -225,11 +233,11 @@ point to spend in that tree. The rules — untrained work, apprenticeships, resp
 
 | Node | Does |
 |---|---|
-| **Spinner** | Spin and sew: craft cloth, simple garments and the clothcrafting tools; use the loom and clothcrafting station. |
+| **Spinner** | Spin and sew: craft cloth and simple garments — shirts, tunics, caps, trousers, skirts, socks and sashes — and the clothcrafting tools; use the loom and clothcrafting station. |
 | **Cobbler** | Sturdy stitching. Armour wears 15% slower. |
-| **Leatherworker** | Work hide into leather armour, gloves, straps and bundles. |
-| **Insulation** | Sew climate clothing for taiga, snow, savanna, swamp, jungle and desert. Layered clothing also grants +0.5 heat and cold resistance. |
-| **Fine Attire** | Sew silk, wool and denim garments, capes, hats and fine accessories. |
+| **Leatherworker** | Work hide into leather armour, gloves, straps and bundles, and leather belts, boots, bracers, jerkins and aprons. |
+| **Insulation** | Sew climate clothing for taiga, snow, savanna, swamp, jungle and desert, and coats, greatcoats, hoods, fur hats, mittens and mantles. Layered clothing also grants +0.5 heat and cold resistance. |
+| **Fine Attire** | Sew silk, wool and denim garments, capes, hats and fine accessories — doublets, bodices, veils, feathered hats — and jewellery: rings, bangles, necklaces, torcs and circlets. |
 | **Warmweave** | Keystone — northern gear. +1.5 cold resistance, and less damage from freezing. <sub>*Exclusive with Coolweave.*</sub> |
 | **Coolweave** | Keystone — desert and sea gear. +1.5 heat resistance, and less damage from fire. <sub>*Exclusive with Warmweave.*</sub> |
 | **Enchanted Weave** | Keystone — cloth that turns spells. -12% magic damage taken. <sub>*Exclusive with Master Tanner.*</sub> |
@@ -270,17 +278,17 @@ point to spend in that tree. The rules — untrained work, apprenticeships, resp
 
 | Node | Does |
 |---|---|
-| **Cook** | Cook proper dishes: use the cooking pot, skillet and stove, and craft them. |
+| **Cook** | Cook proper dishes: use the cooking pot, skillet and stove, and craft them — soups, stews, porridges and each land's dishes. |
 | **Nutrition** | Every meal goes further: +15% nourishment from food. |
-| **Preserver** | Salt, smoke and dry: use the smoker. |
-| **Rations** | Compact food for the road: sandwiches, wraps, pies, cake and cookies. |
+| **Preserver** | Salt, smoke, dry and pickle: use the smoker; jams, pickles, smoked cheese, cured ham, sausage and jerky. |
+| **Rations** | Compact food for the road: sandwiches, wraps, pies, pasties, hardtack, waybread, pemmican and each land's rations. |
 | **Hearty Meals** | A hearty meal (6+ hunger) grants Regeneration for 8 seconds. |
-| **Delicacies** | Rare dishes and feasts: roasts, glazed ham, pies and platters. |
+| **Delicacies** | Rare dishes and feasts: roasts, glazed ham, tarts, cakes, custard, sweetmeats and the four regional feasts. |
 | **Feastmaster** | Keystone — shared tables. Allies near you gain Saturation while you stand by a lit campfire. <sub>*Exclusive with Field Cook.*</sub> |
 | **Field Cook** | Keystone — cooking anywhere. +20% nourishment; hearty meals also grant Speed for 30 s. <sub>*Exclusive with Feastmaster.*</sub> |
 | **Banquet** | Keystone — the laid feast. Hearty meals grant Health Boost for 2 minutes. <sub>*Exclusive with Iron Rations.*</sub> |
 | **Iron Rations** | Keystone — food that keeps you going. +30% nourishment, and less damage from starving. <sub>*Exclusive with Banquet.*</sub> |
-| **Master Brewer** | Keystone — drinks: cider, cocoa and juices; hearty meals grant Resistance for 30 s. <sub>*Exclusive with Campaign Cook.*</sub> |
+| **Master Brewer** | Keystone — brewing: worts, musts and mashes that ferment into ale, mead, cider and wine; distil spirits and mix liqueurs, toddies and grog. Hearty meals grant Resistance for 30 s. <sub>*Exclusive with Campaign Cook.*</sub> |
 | **Campaign Cook** | Keystone — feed an army. +25% nourishment; allies by your campfire regenerate. <sub>*Exclusive with Master Brewer.*</sub> |
 
 ### Alchemy & Medicine
@@ -293,10 +301,10 @@ point to spend in that tree. The rules — untrained work, apprenticeships, resp
 
 | Node | Does |
 |---|---|
-| **Apothecary** | Brew remedies and potions: use and craft the brewing stand. |
+| **Apothecary** | Brew remedies and potions: use and craft the brewing stand; distil aqua vitae and make tinctures, salves, antidotes, tonics and warming or cooling draughts. |
 | **Field Medic** | Ability: sneak-use a person or animal with paper as a bandage — heals 4 and cures poison (every 10 s). |
 | **Distiller** | Potions you drink last 20% longer. |
-| **Physician** | Advanced healing: craft golden apples, glistering melon and fermented spider eyes. +10% healing. |
+| **Physician** | Advanced healing: golden apples, glistering melon, fermented spider eyes, vitality elixirs, restoratives, the panacea, and potent or lasting elixirs. +10% healing. |
 | **XP Distillation** | Ability: sneak-use a glass bottle to bottle 10 experience points. |
 | **Healer** | Keystone — cures and regen. +20% healing, +20% natural regeneration. <sub>*Exclusive with Chemist.*</sub> |
 | **Chemist** | Keystone — poisons and acids. -30% magic damage (poison, harming) taken; potions last 25% longer. <sub>*Exclusive with Healer.*</sub> |
@@ -478,22 +486,22 @@ point to spend in that tree. The rules — untrained work, apprenticeships, resp
 
 **42 nodes** — 14 trade nodes, shown below in the order the tree opens them, and 28 small steps between them.
 
-**Experience from:** Cast nature, ice or lightning spells (+2+ by cost)
+**Experience from:** Cast nature, ice or lightning spells (+2+ by cost) · Craft a focus (+10)
 
 | Node | Does |
 |---|---|
-| **Initiate of the Weave** | Cast nature, ice and lightning spells (Iron's Spells), and use Ars Nouveau spell books. Your Nature Grimoire holds Oakskin. +20 max mana. Tier IV+ spells consume glow berries; legendary spells also a Weald-jade. |
+| **Initiate of the Weave** | Cast nature, ice and lightning spells (Iron's Spells), and use Ars Nouveau spell books. Your Nature Grimoire holds Oakskin. +20 max mana. Tier IV+ spells consume glow berries; legendary spells also a Weald-jade. Craft the Oaken Focus. |
 | **Verdant Touch** | Learn Icicle. Crops around you grow faster; each nature spell you cast mends you a little; +10% nature spell power. |
 | **Beast Speech** | Wild animals leave you be unless you strike first; -15% damage from beasts. |
-| **Grovecaller** | Unlock uncommon Nature spells; learn Root and Poison Splash. Foes who strike you in melee may be caught by thorns and rooted. +1 nature spell level. |
+| **Grovecaller** | Unlock uncommon Nature spells; learn Root and Poison Splash. Foes who strike you in melee may be caught by thorns and rooted. +1 nature spell level. Craft the Weald-jade Focus. |
 | **Weave-Well** | Your mana returns twice as fast among trees, in rain, or standing in water; +15 max mana. |
 | **Mending Bloom** | Learn Frostwave. Allies near you regenerate while you stand in rain or by a campfire. |
 | **Sky-Spark** | Learn Electrocute and Shockwave; +10% lightning spell power. |
-| **Warden** | Keystone — roots and barriers. Unlock rare spells; learn Ice Block and Ice Tomb. Bark closes over you when badly hurt (Absorption II, every 90 s). -15% damage taken. <sub>*Exclusive with Bloomweaver.*</sub> |
-| **Bloomweaver** | Keystone — healing and growth. Unlock rare spells; learn Firefly Swarm. Every nature spell also heals allies around you. +20% healing; crops grow faster still. <sub>*Exclusive with Warden.*</sub> |
+| **Warden** | Keystone — roots and barriers. Unlock rare spells; learn Ice Block and Ice Tomb. Bark closes over you when badly hurt (Absorption II, every 90 s). -15% damage taken. Craft the Grove Heart. <sub>*Exclusive with Bloomweaver.*</sub> |
+| **Bloomweaver** | Keystone — healing and growth. Unlock rare spells; learn Firefly Swarm. Every nature spell also heals allies around you. +20% healing; crops grow faster still. Craft the Grove Heart. <sub>*Exclusive with Warden.*</sub> |
 | **Wild Shape** | Beast-swift: +10% movement speed and jump; leaping bounds while sprinting, and night-eyes in the dark. |
-| **Heart of the Grove** | Keystone — sanctuary. Unlock epic spells. Stand still, crouched, to root a healing grove around you. +2 nature spell levels; regeneration by a campfire. <sub>*Exclusive with Nature's Wrath.*</sub> |
-| **Nature's Wrath** | Keystone — the wild answers. Unlock epic spells; learn Summon Polar Bear and Blight. In a fight a wolf comes to your side (every 3 min). +20% summon damage; +15% nature spell power. <sub>*Exclusive with Heart of the Grove.*</sub> |
+| **Heart of the Grove** | Keystone — sanctuary. Unlock epic spells. Stand still, crouched, to root a healing grove around you. +2 nature spell levels; regeneration by a campfire. Craft the Wildcrown Focus. <sub>*Exclusive with Nature's Wrath.*</sub> |
+| **Nature's Wrath** | Keystone — the wild answers. Unlock epic spells; learn Summon Polar Bear and Blight. In a fight a wolf comes to your side (every 3 min). +20% summon damage; +15% nature spell power. Craft the Wildcrown Focus. <sub>*Exclusive with Heart of the Grove.*</sub> |
 | **Stormcaller** | Keystone — weather and lightning. Unlock legendary spells; learn Chain Lightning, Lightning Lance and Thunderstorm. In a thunderstorm your blows may call the lightning. +2 lightning spell levels. <sub>*Exclusive with Lifebinder.*</sub> |
 | **Lifebinder** | Keystone — life held fast. Unlock legendary spells. Once every 10 minutes, a companion who falls near you is held back from death. Allies near you regenerate in combat; +15% healing. <sub>*Exclusive with Stormcaller.*</sub> |
 
@@ -503,21 +511,21 @@ point to spend in that tree. The rules — untrained work, apprenticeships, resp
 
 **39 nodes** — 13 trade nodes, shown below in the order the tree opens them, and 26 small steps between them.
 
-**Experience from:** Cast fire or evocation spells (+2+ by cost)
+**Experience from:** Cast fire or evocation spells (+2+ by cost) · Craft a focus (+10)
 
 | Node | Does |
 |---|---|
-| **Ember Adept** | Cast fire and evocation spells (Iron's Spells). Your Forge Grimoire holds Firebolt. +20 max mana. Tier IV+ spells consume blaze powder; legendary spells also an Emberiron ingot. |
+| **Ember Adept** | Cast fire and evocation spells (Iron's Spells). Your Forge Grimoire holds Firebolt. +20 max mana. Tier IV+ spells consume blaze powder; legendary spells also an Emberiron ingot. Craft the Ember Charm. |
 | **Forgeheart** | Heat-born: your mana returns twice as fast near fire, lava or a forge, or in hot lands. +1 heat resistance, -20% fire damage. |
 | **Cinder Bolt** | Learn Fire Arrow and Scorch; +1 fire spell level; +10% fire spell power. |
 | **Bellows Breath** | Learn Gust and Firecracker; +15 max mana; +10% mana regeneration. |
 | **Molten Weapon** | For 20 s after you cast a fire spell, your weapon burns: melee blows set foes alight. +15% melee damage to burning foes. |
-| **Quake** | Unlock uncommon spells; learn Spectral Hammer and Magma Bomb. Landing from a fall of 4+ blocks slams foes around you. +1 evocation spell level. |
-| **Pyromancer** | Keystone — burn and blast. Unlock rare spells; learn Fireball and Wall of Fire. +20% fire spell power; +15% magic damage. <sub>*Exclusive with Ironsong.*</sub> |
-| **Ironsong** | Keystone — forge-blessed arms. Unlock rare spells; learn Shield. Each forge spell tempers the weapon in your hand (repairs it a little). +10% melee damage; gear wears 20% slower. <sub>*Exclusive with Pyromancer.*</sub> |
+| **Quake** | Unlock uncommon spells; learn Spectral Hammer and Magma Bomb. Landing from a fall of 4+ blocks slams foes around you. +1 evocation spell level. Craft the Emberiron Focus. |
+| **Pyromancer** | Keystone — burn and blast. Unlock rare spells; learn Fireball and Wall of Fire. +20% fire spell power; +15% magic damage. Craft the Forgeheart Focus. <sub>*Exclusive with Ironsong.*</sub> |
+| **Ironsong** | Keystone — forge-blessed arms. Unlock rare spells; learn Shield. Each forge spell tempers the weapon in your hand (repairs it a little). +10% melee damage; gear wears 20% slower. Craft the Forgeheart Focus. <sub>*Exclusive with Pyromancer.*</sub> |
 | **Eruption** | Learn Heat Surge; +1 fire spell level; -30% explosion damage. |
-| **Living Flame** | Keystone — the flame walks with you. Unlock epic spells; learn Flaming Strike and Flaming Barrage. Whoever strikes you catches fire. +25% summon damage; Fire Resistance in combat. <sub>*Exclusive with Warforge.*</sub> |
-| **Warforge** | Keystone — arm allies. Unlock epic spells; learn Arrow Volley. Your forge spells mend the weapons of allies near you, and they fight with Strength while you hold a sword. <sub>*Exclusive with Living Flame.*</sub> |
+| **Living Flame** | Keystone — the flame walks with you. Unlock epic spells; learn Flaming Strike and Flaming Barrage. Whoever strikes you catches fire. +25% summon damage; Fire Resistance in combat. Craft the Primordial Brand. <sub>*Exclusive with Warforge.*</sub> |
+| **Warforge** | Keystone — arm allies. Unlock epic spells; learn Arrow Volley. Your forge spells mend the weapons of allies near you, and they fight with Strength while you hold a sword. Craft the Primordial Brand. <sub>*Exclusive with Living Flame.*</sub> |
 | **Magmawright** | Keystone — earth and lava. Unlock legendary spells; learn Blaze Storm, Fire Breath and Raise Hell. +2 fire spell levels; Fire Resistance underground. <sub>*Exclusive with Emberguard.*</sub> |
 | **Emberguard** | Keystone — flame armour. Unlock legendary spells. When badly hurt, a shell of embers wraps you (Fire Resistance, Absorption II; every 90 s). 25% of melee damage returned; -30% fire damage. <sub>*Exclusive with Magmawright.*</sub> |
 
@@ -527,21 +535,21 @@ point to spend in that tree. The rules — untrained work, apprenticeships, resp
 
 **39 nodes** — 13 trade nodes, shown below in the order the tree opens them, and 26 small steps between them.
 
-**Experience from:** Cast holy spells (+2+ by cost)
+**Experience from:** Cast holy spells (+2+ by cost) · Craft a focus (+10)
 
 | Node | Does |
 |---|---|
-| **Acolyte of the Light** | Cast holy spells (Iron's Spells). Your Holy Grimoire holds Guiding Bolt. +20 max mana. Tier IV+ spells consume glowstone dust; legendary spells also a Sunstone. |
+| **Acolyte of the Light** | Cast holy spells (Iron's Spells). Your Holy Grimoire holds Guiding Bolt. +20 max mana. Tier IV+ spells consume glowstone dust; legendary spells also a Sunstone. Craft the Votive Charm. |
 | **Blessing** | Learn Blessing of Life. Each holy spell you cast lifts one ailment from you. +15% healing; +10% holy spell power. |
 | **Warding Light** | Learn Fortify. -20% damage from the corrupt and undead. |
-| **Smite** | Unlock uncommon Holy spells; learn Heal and Divine Smite. +20% damage to the corrupt and undead; +1 holy spell level. |
+| **Smite** | Unlock uncommon Holy spells; learn Heal and Divine Smite. +20% damage to the corrupt and undead; +1 holy spell level. Craft the Sunstone Focus. |
 | **Dawnlight** | Your mana returns twice as fast in open daylight or by candle and lantern light; +15 max mana. |
 | **Sanctuary** | Learn Cloud of Regeneration. Cast a holy spell while crouching to ward the ground for 20 s: foes inside are slowed and revealed, allies shielded. Allies near you gain Resistance by a campfire. |
-| **Cleric** | Keystone — cures and revives. Unlock rare spells; learn Greater Heal and Healing Circle. +25% healing; allies near you regenerate in combat. <sub>*Exclusive with Templar.*</sub> |
-| **Templar** | Keystone — radiant arms. Unlock rare spells; learn Haste. Your blows sear whoever is fighting you with light. +15% melee damage; +20% damage to the corrupt. <sub>*Exclusive with Cleric.*</sub> |
+| **Cleric** | Keystone — cures and revives. Unlock rare spells; learn Greater Heal and Healing Circle. +25% healing; allies near you regenerate in combat. Craft the Dawnlight Reliquary. <sub>*Exclusive with Templar.*</sub> |
+| **Templar** | Keystone — radiant arms. Unlock rare spells; learn Haste. Your blows sear whoever is fighting you with light. +15% melee damage; +20% damage to the corrupt. Craft the Dawnlight Reliquary. <sub>*Exclusive with Cleric.*</sub> |
 | **Consecration** | The ground about you is hallowed: whatever is fighting you nearby slowly burns. +1 holy spell level; -15% magic damage taken. |
-| **Beacon** | Keystone — a lasting field. Unlock epic spells; learn Cleanse. Your holy spells shield allies near you (Absorption). Allies near you gain Absorption and Regeneration by a campfire. <sub>*Exclusive with Sunfire.*</sub> |
-| **Sunfire** | Keystone — judgement. Unlock epic spells; learn Sunbeam and Wisp. +2 holy spell levels; +20% holy spell power. <sub>*Exclusive with Beacon.*</sub> |
+| **Beacon** | Keystone — a lasting field. Unlock epic spells; learn Cleanse. Your holy spells shield allies near you (Absorption). Allies near you gain Absorption and Regeneration by a campfire. Craft the Radiant Aegis. <sub>*Exclusive with Sunfire.*</sub> |
+| **Sunfire** | Keystone — judgement. Unlock epic spells; learn Sunbeam and Wisp. +2 holy spell levels; +20% holy spell power. Craft the Radiant Aegis. <sub>*Exclusive with Beacon.*</sub> |
 | **Exorcist** | Keystone — banish corruption. Unlock legendary spells. +30% damage to and -30% damage from the corrupt and undead; kills of the corrupt restore you. <sub>*Exclusive with Martyr.*</sub> |
 | **Martyr** | Keystone — sacrifice. Unlock legendary spells; learn Angel Wings. You take a third of the blows aimed at companions near you; survive a killing blow once every 2 minutes; allies near you gain Resistance in combat. <sub>*Exclusive with Exorcist.*</sub> |
 

@@ -18,6 +18,7 @@ not be included on those terms, it was removed rather than carried.
 | | | |
 |:-:|---|---|
 | <img src="images/icons/quill.svg" width="32"> | **Resource pack** | **Excalibur** by Matt Dillow (*Maffhew*) — the pack's entire texture identity, carried unaltered under its attribution terms |
+| <img src="images/icons/quill.svg" width="32"> | **Bathyal UI** | The project's own small resource pack, loaded above Excalibur: vanilla's container screens recoloured into the window palette. Turn it off under *Resource Packs* to see Excalibur's container art |
 | <img src="images/icons/sun.svg" width="32"> | **Shader** | **Nostalgia** by RRe36 — fetched from its own page, **off by default** |
 | <img src="images/icons/cog.svg" width="32"> | **The project** | AI-assisted throughout, directed by TAS-69 — see [AI Disclosure](AI-Disclosure) |
 

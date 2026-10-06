@@ -73,7 +73,27 @@ Each land has its own metals and gems, found **most often** at home and more rar
 <img src="images/photo/equipment-sets.png" alt="Frostiron, Wealdbronze, Emberiron and Tidesteel armour and tools" width="100%">
 
 Northern Frostiron lamellar and fur, Wealdbronze leaf and scale, angular draconic Emberiron, ornate maritime Tidesteel.
-All sixteen pieces of regional metal armour give **temperature resistance**. Each material's own special effects, beyond
-its tier, are still being built — see the [Roadmap](Roadmap). Silver and lead come from **Oreganized**.
+All sixteen pieces of regional metal armour give **temperature resistance**, and each metal carries a **signature** of its
+own, on top of whatever quality the piece rolled:
+
+| Metal | Armour, each piece | Weapons and tools |
+|---|---|---|
+| **Frostiron** · Cold Endures | +0.5 cold resistance | 25% to chill what it strikes |
+| **Wealdbronze** · Living Alloy | +1.5% speed, +4% healing received | heals you for 8% of the damage it deals |
+| **Emberiron** · Forge-Born | +0.5 heat resistance, burning 10% shorter | 20% to set what it strikes alight |
+| **Tidesteel** · Brine-Proof | +8% swimming, +0.5 breath | +20% damage in water or rain; tools work underwater |
+
+Silver and lead come from **Oreganized**.
+
+### Where a piece is found
+
+Where equipment comes from tilts its quality: village chests and ordinary creatures are stingier than a smithy's
+table, dungeons and old structures more generous, and the great beasts most of all. The material's own ceiling still
+holds.
+
+### The ceiling
+
+Each bonus is capped on its own piece, and a whole kit is capped too: one stat from everything you wear and hold can
+add up to **two great pieces' worth**, no more. Flaws still count against the total.
 
 Clothes are not armour — they are worn over it, in their own slots: [Survival](Survival#clothing).
