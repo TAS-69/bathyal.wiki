@@ -24,6 +24,8 @@ Combat is learnt like any trade, in four trees: **Melee & Martial**, **Ranged & 
 |:-:|---|
 | <img src="images/icons/swords.svg" width="32"> | **Bandits** — outlaws of every race, armed and dressed like people, haunting the roads and the wilds. |
 | <img src="images/icons/bow.svg" width="32"> | **Predatory wildlife** — wolves that hunt, lions, snow leopards, crocodiles, bears, sharks and more, by region. |
+| <img src="images/icons/leaf.svg" width="32"> | **Slimes** in each land's colours — Alderyn's green bog slimes cling and slow you, Veridia's violet bloom slimes sting with poison, Suraza's amber ember slimes burn. |
+| <img src="images/icons/flame.svg" width="32"> | **Feral half-beasts** — harpies that swoop from Alderyn's hills, arachnes that climb Veridia's jungle trunks and bind you in web, lamias that coil about you in Suraza's deserts. |
 | <img src="images/icons/eye.svg" width="32"> | **Stranger things** in the wilds. |
 | <img src="images/icons/crown.svg" width="32"> | **Bosses and set pieces** in ruins and dungeons from several adventure mods. |
 

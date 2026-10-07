@@ -9,6 +9,11 @@ power — then **Talk** or **Trade**. Conversation uses Bathyal's own interface:
 you, **two-column choices**, longer lines paged, and **Back** to step out of a branch. You both hold still while you
 talk; anything you cannot do is greyed out with the reason.
 
+Some things people keep to themselves until they trust you. Ask **"Is there anything you'd welcome?"** and they name
+one of the three things they would most like as a gift — one a day; ask **"What faith do you keep?"** and they answer
+only if they trust you enough, and some faiths are dangerous to admit. See
+[Factions and Faiths](Factions-and-Faiths#race-faith-and-regard).
+
 What people say depends on **who they are and who you are** — their power and mood, your race and standing — and on
 **where you are**: every settlement has its own **rumours**, and a place remembers what happened in it. A **Hated** player
 is refused conversation.

@@ -2,7 +2,7 @@
 
 <img src="images/art/facts-settlements.svg" alt="Buildings, settlements per land and piers" width="100%">
 
-**40 settlements** — capitals, cities, towns and villages, **3,113 buildings** in all — laid out from
+**40 settlements** — capitals, cities, towns and villages, **3,106 buildings** in all — laid out from
 the map rather than scattered, and joined by **121 roads**.
 
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/city-plans.png" alt="The street plans of Valeria, Everbloom and Firehaven" width="100%">
@@ -25,6 +25,7 @@ the map rather than scattered, and joined by **121 roads**.
 | <img src="images/icons/road.svg" width="28"> **Streets to walk** | Graded paths and stairs; every road leads somewhere. |
 | <img src="images/icons/smith.svg" width="28"> **Shopfronts by trade** | A baker's oven, a smith's forge bay, a tailor's jettied floor, a herbalist's glasshouse. |
 | <img src="images/icons/chandler.svg" width="28"> **Dressed squares** | Benches, handcarts, woodpiles, washing lines, tethered animals, lamps at night. |
+| <img src="images/icons/sun.svg" width="28"> **A church in every settlement** | A chapel, temple or cathedral of Church Solaris in Alderyn; a Weave shrine or grove temple in Veridia; a Forge shrine or temple in Suraza — each with a keeper who heals, blesses and baptises. See [Factions and Faiths](Factions-and-Faiths#churches-and-baptism). |
 | <img src="images/icons/farmer.svg" width="28"> **Farmland** | Belts of fields and pastures with livestock, fences and gates. |
 | <img src="images/icons/figure.svg" width="28"> **Residents** | Townsfolk in trade dress, with names and voices that match them, following home, work and rest. |
 | <img src="images/icons/guard.svg" width="28"> **The watch** | Guards in every settlement, and each land's knights — the Church's in Alderyn, elven in Veridia, Drakara in Suraza. |

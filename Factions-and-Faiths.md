@@ -57,6 +57,29 @@ by mouth. It has no magic school.
 |---|---|---|---|
 | **The Hearth-Tales** | <img src="images/icons/scales.svg" width="18"> Outlawed; gatherings treated as heresy | <img src="images/icons/leaf.svg" width="18"> Welcomed into the Weave — the one place to worship openly | <img src="images/icons/flame.svg" width="18"> The lowest castes keep a desperate strain of the Forge |
 
+### Churches and baptism
+
+Every settlement has a house of its land's faith: a **chapel** in an Alderyn village, a **temple** in a town and a
+**cathedral** in a city; a **Weave shrine** or **grove temple** in Veridia; a **Forge shrine** or **Forge temple** in
+Suraza. In the slums of Alderyn's towns and cities, unmarked on any map, the Hearth-Tales keep a **hearth shrine**.
+
+A church's **keeper** — Sun-Priest, Grove-Keeper, Flame-Warden or Hearth-Keeper — offers, under **Worship** on their card:
+
+| | |
+|---|---|
+| **Prayer for healing** | Mends every wound and limb and clears poisons and sickness. |
+| **Blessings** | Three per faith, lasting 30 to 60 minutes: the Light's protection, sight in the dark, the Weave's quick step, the Forge's fire-proof skin, the hearth's warmth against the cold, and more. Some are given only to the faithful. |
+| **Baptism** | Joins you to the faith. |
+| **Offerings** | Gifts to the church, which its keeper and its land remember. |
+
+**No one is born into a faith.** You choose one by finding a keeper who will baptise you — and not every keeper will.
+A faith admits its own peoples readily and others only once trust is earned; **Church Solaris never baptises or heals
+a demi-human**, and the Hearth-Tales open their doors to outsiders only rarely. The rite asks an offering, and a second
+baptism must wait a few days. A faith can be renounced, but its believers remember.
+
+Believers pay less at their own church, earn more experience in their church's school of magic, are greeted as one of
+the faithful, and are trusted more quickly by those who share their faith.
+
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/rule.svg" alt="" width="100%">
 
 ## ◆ Standing
@@ -70,10 +93,33 @@ offered.
 |:-:|---|---|
 | <img src="images/icons/crown.svg" width="34"> | **Faction standing** | Your tier with each power, on the seven-step ladder above. Quests, the defence of settlements and the magic you are seen using move it. |
 | <img src="images/icons/tower.svg" width="34"> | **Settlement standing** | What one town thinks of you, −100 to 100. Defending it and doing its work raise it; it moves its prices by up to 10%. |
-| <img src="images/icons/figure.svg" width="34"> | **Personal regard** | What one resident thinks of you, −100 to 100, shown on their card. |
+| <img src="images/icons/figure.svg" width="34"> | **Personal regard** | What one resident thinks of you, −100 to 100, shown on their card. Point at it to see what it is made of. |
 
 Residents belong to the power of their home land and keep it when they travel. A **Hated** player is refused
 conversation.
+
+### Race, faith and regard
+
+A resident's regard for you is your history with them, plus what you share:
+
+- **Faction** works as a flat effect: prices, mood and greetings follow your standing with their power.
+- **Race** matters most. Someone of your own people likes you a little more from the first meeting, warms to you
+  faster and cools more slowly — and each people is different: Packers are the most loyal to their own, elves the
+  slowest to warm but the slowest to forget. People of other races may simply start colder, or warmer.
+- **Faith** works the same way, a little less strongly, and differently for each faith and for each people within it:
+  a human Solarian holds a fellow believer closer than an elven one does. Rival faiths start you lower and make every
+  slight count for more.
+
+**Faith is private.** Nobody's faith is shown until you ask them, and they answer only once they trust you enough —
+more so for a faith that is dangerous to admit where they live, or if their people distrust yours, less if you share
+their faith or their homeland. No people keeps one faith: most follow their land's church or their own, but some
+choose otherwise.
+
+Race and faith together can make a fellow believer of your own people warm to you half again as fast. Regard grows
+when you talk each day, help, trade fairly and give **gifts**. Everyone wants three particular things — one for
+their trade, one their people love, one from their homeland — so a Veridian baker and a Surazan smith want very
+different things. Ask them what they would welcome to learn one a day; only a wished-for gift counts, once a day. **Trusted** residents charge a
+quarter less at their church, and a **Close Ally** half.
 
 ### Where you start
 

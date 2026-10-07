@@ -1,4 +1,4 @@
-**[Bathyal](Home)** · v0.11.23 alpha
+**[Bathyal](Home)** · v0.11.28 alpha
 
 **Start**
 - [Getting Started](Getting-Started)
