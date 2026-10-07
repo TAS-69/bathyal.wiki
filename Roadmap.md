@@ -3,7 +3,7 @@
 Bathyal is an alpha. This page follows every public build and shows what is built, what has been tested and what is
 still to come. There is no promised release schedule.
 
-**Current public build:** [v0.11.22](https://github.com/TAS-69/bathyal/releases/tag/v0.11.22) · **Last updated:**
+**Current public build:** [v0.11.23](https://github.com/TAS-69/bathyal/releases/tag/v0.11.23) · **Last updated:**
 2026-10-06
 
 <img src="images/art/roadmap-summary.svg" alt="How many areas are implemented or partial, and how many are tested" width="100%">
@@ -14,7 +14,7 @@ still to come. There is no promised release schedule.
 
 | Built | | Tested | |
 |---|---|---|---|
-| <img src="images/status/implemented.svg" height="24"> | The system exists in code and content. | <img src="images/status/player.svg" height="24"> | Its main path has been played through by the creator in the running pack. |
+| <img src="images/status/implemented.svg" height="24"> | The system exists in code and content. | <img src="images/status/player.svg" height="24"> | Its main path has been played through in the running pack. |
 | <img src="images/status/partial.svg" height="24"> | Useful parts exist; content, integration or acceptance remains. | <img src="images/status/runtime.svg" height="24"> | A controlled game test passed; narrower than a full playthrough. |
 | | | <img src="images/status/none.svg" height="24"> | Built, but not yet run in a client. |
 
