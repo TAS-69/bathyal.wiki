@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**[◈ &nbsp;Download v0.11.28](https://github.com/TAS-69/bathyal/releases)** &nbsp;·&nbsp;
+**[◈ &nbsp;Download v0.11.31](https://github.com/TAS-69/bathyal/releases)** &nbsp;·&nbsp;
 **[◆ &nbsp;Roadmap](Roadmap)** &nbsp;·&nbsp;
 **[▸ &nbsp;Getting started](Getting-Started)** &nbsp;·&nbsp;
 **[▪ &nbsp;Repository](https://github.com/TAS-69/bathyal)**
@@ -16,11 +16,21 @@ pay, the work you are offered and how a town greets you.
 
 <img src="images/art/facts-home.svg" alt="Six races, twenty-three callings, the skill trees, settlements and quests" width="100%">
 
-> **Alpha · v0.11.28.** Features are missing, numbers are untuned and worlds will not survive updates — the
+> **Alpha · v0.11.31.** Features are missing, numbers are untuned and worlds will not survive updates — the
 > [Roadmap](Roadmap) shows exactly where each system stands. **This wiki is spoiler-free:** it covers the world, its
 > peoples and their recorded history, and how every system works. The story is left for you to play.
 
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/rule.svg" alt="" width="100%">
+
+### In v0.11.31
+
+New places and encounters await beyond familiar routes. Architecture, interiors, lighting, pedestrian access,
+residents and voices have been refined, alongside fixes to training, faith, wanted cases, equipment, casting and
+fleet persistence. Names and routes for discoveries stay out of this wiki.
+
+Core systems have passed basic play checks; full campaign, multiplayer, balance and extended performance
+acceptance remain open. See the [release notes](https://github.com/TAS-69/bathyal/releases/tag/v0.11.31)
+and [Roadmap](Roadmap). Start a fresh world to see the current generation.
 
 ### The world
 

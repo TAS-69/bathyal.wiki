@@ -7,6 +7,10 @@ terrain, coastline, biome and climate rather than from noise, so the seed change
 you can walk through, a frontier is hostile for a reason, and the shipping lanes run where they do because the ports are
 where they are.
 
+The known charts do not tell every story. Recent additions offer more to discover beyond familiar routes;
+their locations and means of access are left to play. Existing generated chunks keep their previous structures,
+so a fresh world is recommended for the current generation.
+
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/world.png" alt="The Known World — the three settled lands, their capitals and their roads" width="100%">
 
 <sub>Drawn from the same image the generator reads, at the same coordinates: its coastline is the coastline the world

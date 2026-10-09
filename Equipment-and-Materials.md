@@ -93,7 +93,8 @@ holds.
 
 ### The ceiling
 
-Each bonus is capped on its own piece, and a whole kit is capped too: one stat from everything you wear and hold can
-add up to **two great pieces' worth**, no more. Flaws still count against the total.
+Each rolled attribute bonus is capped on its own piece. Across worn and held equipment, these rolled modifiers
+are limited to **twice the single-piece cap** for the stat; flaws count against that total. Base equipment,
+regional material traits, skills, enchantments and special ability effects remain separate from this ceiling.
 
 Clothes are not armour — they are worn over it, in their own slots: [Survival](Survival#clothing).

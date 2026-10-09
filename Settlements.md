@@ -5,6 +5,10 @@
 **40 settlements** — capitals, cities, towns and villages, **3,106 buildings** in all — laid out from
 the map rather than scattered, and joined by **121 roads**.
 
+Recent building work refines purposeful interiors, household facilities, lighting, watch accommodation and
+pedestrian access. New routes use stairs at one-block rises, with controlled checks for access to workplaces
+and beds. Fresh worlds are needed to see revised generation; existing buildings are not replaced.
+
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/city-plans.png" alt="The street plans of Valeria, Everbloom and Firehaven" width="100%">
 
 ## ◆ How each people builds

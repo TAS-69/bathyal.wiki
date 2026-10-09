@@ -26,6 +26,10 @@ is refused conversation.
 speakers changing, and objectives written as what you mean to do next rather than as instructions. Rewards are paid in
 **Bits**, items and **standing** — with the person, their settlement and their power.
 
+Recent additions extend exploration with further story-led places and encounters. Their names, inhabitants,
+access conditions and outcomes are deliberately omitted here. The current content still needs complete
+quest-chain playthroughs; basic system checks are not full campaign acceptance.
+
 ## ◆ The journal
 
 <img src="images/icons/scroll.svg" width="30" align="left"> The **Journal** (**J**, or its tab in the character window) holds your quests

@@ -62,9 +62,12 @@ legendary ones send a shockwave out across the ground and a beam into the sky. A
 
 ## ◆ Ars Nouveau
 
-Spells written in **Ars Nouveau** books count as well. A spell belongs to the school most of its glyphs do — fire to the
-Forge; earth, water, air and conjuration to the Weave; warding and healing to the Light — needs that school's root,
-trains it, and is judged by onlookers like any other spell.
+Spells written in **Ars Nouveau** books count as well. Their glyphs are associated with Bathyal's schools — fire with
+the Forge; earth, water, air and conjuration with the Weave; warding and healing with the Light. Casting trains a
+school and is judged by onlookers like any other spell.
+
+Its glyph tiers and participating schools also determine the required training and reagents. A mixed-school
+spell must meet each involved school's requirements; payment is applied on successful casting.
 
 ## ◆ Legendary spells and catalysts
 

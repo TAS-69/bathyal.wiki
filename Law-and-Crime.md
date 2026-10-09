@@ -26,6 +26,8 @@ When the guard reaches you, you both stand still and **the charge is read**. **P
 minutes up to 50 Bits, 15 up to 300, 30 beyond; or **resist**, and every guard and knight nearby attacks, the fine
 doubles and 5 minutes are added. Escape, and you stay **wanted** for 15 minutes or until you die.
 
+Wanted cases survive a server restart. Their remaining duration pauses while the server is offline.
+
 ## ◆ The watch
 
 <img src="images/icons/guard.svg" width="30" align="left"> Guards can be **talked to**, **pickpocketed** and **bribed** —

@@ -75,7 +75,7 @@ A church's **keeper** — Sun-Priest, Grove-Keeper, Flame-Warden or Hearth-Keepe
 **No one is born into a faith.** You choose one by finding a keeper who will baptise you — and not every keeper will.
 A faith admits its own peoples readily and others only once trust is earned; **Church Solaris never baptises or heals
 a demi-human**, and the Hearth-Tales open their doors to outsiders only rarely. The rite asks an offering, and a second
-baptism must wait a few days. A faith can be renounced, but its believers remember.
+baptism must wait three in-game days. Renouncing a faith also starts that three-day wait; its believers remember.
 
 Believers pay less at their own church, earn more experience in their church's school of magic, are greeted as one of
 the faithful, and are trusted more quickly by those who share their faith.
