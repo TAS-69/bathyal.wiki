@@ -16,6 +16,11 @@ Combat is learnt like any trade, in four trees: **Melee & Martial**, **Ranged & 
 
 ## ◆ No vanilla monsters
 
+Regional predators and roaming bandits range from manageable threats to heavily equipped opponents.
+Danger is calculated from the generated world: ordinary wilderness, smaller dangerous pockets and
+rarer severe encounters. Stronger tiers belong deeper in danger; night slightly increases activity.
+An old painted spawn map is no longer required.
+
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/depths.jpg" alt="The southern frontier" width="100%">
 
 **No zombies, skeletons, creepers or other vanilla monsters wander the overworld.** In their place:
@@ -29,8 +34,15 @@ Combat is learnt like any trade, in four trees: **Melee & Martial**, **Ranged & 
 | <img src="images/icons/eye.svg" width="32"> | **Stranger things** in the wilds. |
 | <img src="images/icons/crown.svg" width="32"> | **Bosses and set pieces** in ruins and dungeons from several adventure mods. |
 
-**Danger is mapped**: each land has quieter and more dangerous regions. Hostile creatures never spawn close to
-settlements or along the roads, and hostile ruins never generate on a settlement, its fields or its roads.
+**Natural spawns follow the built layout.** Settlement lots, fields, walls and docks have irregular
+15–30-block buffers; every generated road or path has a 5–10-block buffer from its edge. Coherent noise
+softens the boundary. Changing the generated layout updates its protection automatically; arbitrary
+player-built paving does not create a safe zone. These rules govern new spawns, not enemies walking
+in from outside. Hostile ruins retain their settlement, field and route exclusions.
+
+Wilderness replenishment targets roughly **half bandits and half other terrestrial hostiles** under a
+slightly lower hostile population budget. It fills gaps over time rather than removing existing mobs;
+passive animal limits are unchanged. Marine danger is separate.
 
 ## ◆ Hunting
 

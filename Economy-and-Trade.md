@@ -8,6 +8,10 @@ Your purse is one total, shown in your **Wallet** (**B**): 1,265 reads as *1 Cro
 with 50 Bits; everyone else with 20.** Money is the early path to gear — you can buy a sword before you have the skill to
 use it well.
 
+Defeated hostile enemies have a **very low chance** to drop Bits: smaller threats can yield **1–3**,
+tougher foes **2–5**, and the strongest eligible foes **3–10**. Luck, including **Coin Sense**, improves
+the chance; collected Bits bank automatically. This is occasional income rather than a reliable wage.
+
 ### What things cost
 
 <img src="images/art/prices.svg" alt="What things cost, from a pint of ale to a merchant ship" width="100%">
@@ -27,6 +31,10 @@ use it well.
 | <img src="images/icons/coin.svg" width="30"> | **Selling** never fetches more than about half the buying price. |
 | <img src="images/icons/lumber.svg" width="30"> | **General goods** trade the early materials — twig bundles, pebble piles, sticks, logs, planks, cobblestone, flint, seeds, clay, feathers, bone, raw iron. |
 
+Occupation badges and map markers follow appointed work: a temple keeper opens Worship, an innkeeper
+offers rooms, and craft teachers train their own discipline. Special services do not fall through to a
+general store. Updated markers refresh when you encounter their residents again.
+
 **Residents trade privately** too, from a small personal inventory suited to their work, at prices within about 15% of
 the local shop's.
 
@@ -44,6 +52,13 @@ distance. Alderyn's carters and Suraza's camel convoys run the roads; Veridia's 
 tended by keepers. The larger settlements of Alderyn and Suraza have **stablemasters** selling named horses and camels;
 **Wrenfield**, **Ashkar** and **Tharok** keep small stables; Veridia has none. Between lands you need a ship — and the
 sea has its own trade: [Ships and the Sea](Ships-and-the-Sea#trade-under-sail).
+
+## ◆ Paid field work
+
+Village farmers offer crop-work shifts for a small fee. The farm withholds 30% of actual post-training
+yield as you harvest, and fractions persist between shifts. Permission does not cover livestock or
+buildings. Seed-backed replanting keeps the field productive; permitted crops may very rarely yield a
+Bit. See [Survival](Survival#farm-work) and [Law and Crime](Law-and-Crime).
 
 ## ◆ Services and death
 

@@ -5,6 +5,12 @@ band against you — and every threat is telegraphed before it kills.
 
 <img src="images/photo/farmland.jpg" alt="Farmland at the end of a season" width="100%">
 
+The survival strip matches the hotbar's width and height. Armour sits above health on the left; thirst
+above hunger on the right. The central thermometer changes colour with temperature, with moving arrows
+for warming or cooling and frost or flames at dangerous extremes. A moving seasonal ribbon sits above
+the bars; activity XP runs beneath them. Open chat and hover an indicator for its details, or use H
+for the full Health tab. Air and mount controls appear only when needed.
+
 ## ◆ Temperature
 
 | | |
@@ -31,8 +37,9 @@ character window, which shows every slot and what you carry that can be worn.
 | <img src="images/icons/drop.svg" width="20"> Swamp set | **4.5** |
 | <img src="images/icons/tailor.svg" width="20"> Everyday and profession clothing | a little, by material |
 
-Clothes are made in the **Tailoring** tree: cloth and profession garments, then leather, then the climate sets, then
-fine attire.
+Ordinary clothing recipes are open when you have the materials. **Tailoring** restores full crafting
+practice XP and unlocks advanced attire; cloth, leather and climate garments still demand the resources
+to make them.
 
 ### Everyday wear
 
@@ -123,6 +130,35 @@ makes it **lasting**.
 Twelve sub-seasons of eight days make a **96-day year**, about 32 real hours. **Alderyn** turns through spring, summer,
 autumn and a snowy winter; **Veridia** and **Suraza** keep a **wet season** from winter to spring and a **dry season**
 from summer to autumn, and never snow. The open sea is untouched by seasons.
+
+## ◆ Camping and backpacks
+
+**Traveler's Backpack** adds wearable storage, a bedroll and modular upgrades. The basic stitched pack
+uses leather, string, a wooden chest and a sleeping bag; ordinary camping recipes need no training.
+Sleeping bags use three matching wool with string beneath, avoiding the furniture-sheet recipe.
+Use JEI or the Start Guide for the complete recipes.
+
+Place the pack in the Clothing window's **back** slot, then use its assigned key from Controls to open
+it. You can also hold it and use it, or place it on the ground. Unroll its sleeping bag to camp; sleeping
+does **not** change your return point. Camping still requires a safe place and does not remove thirst,
+temperature, injury or grave rules.
+
+Reinforcement expands storage and upgrade slots while retaining contents. Local metals can reinforce
+the early frame; advanced frames and specialist upgrades follow the appropriate Tailoring, Smithing
+and Engineering requirements. Portable crafting respects the same recipe unlocks and practice-XP
+rules as an ordinary table. Upstream upgrades remain configurable; custom addon upgrades are possible,
+but no new bespoke Bathyal upgrade is claimed.
+
+## ◆ Farm work
+
+Ask an ordinary village farmer to **work the fields**. A small fee buys a daylight shift on that
+settlement's crop plots, retaining normal untrained yield penalties. The farm keeps **30% of the yield
+after those penalties**, withheld during harvesting; fractions carry between shifts. Leaving, dying or
+logging out cannot turn the farm's share into a debt you can discard. Livestock and buildings remain
+private. Permitted crop drops can very rarely contain a Bit.
+
+Right-click a ripe supported crop with a free hand or hoe to harvest it. Replanting reserves a real seed
+from the crop or your inventory; it does not create free seed. See [Law and Crime](Law-and-Crime).
 
 ## ◆ Death
 

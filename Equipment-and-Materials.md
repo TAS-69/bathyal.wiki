@@ -8,6 +8,10 @@ of its own**, fixed to that piece the moment it is obtained — crafted, smelted
 in. The tooltip shows exactly what the piece rolled, and the effect is the same calculation. Tiers come from **Sol's
 Item Rarity**; the bonuses are Bathyal's own.
 
+Ordinary gear is craftable when you have its materials, with reduced practice XP until trained.
+High-end equipment and specialist work keep their stated requirements. Armour's thermal protection
+works alongside clothing; optional reforging updates its displayed quality without losing the piece's individual identity.
+
 <img src="images/art/rarity.svg" alt="Common, Uncommon, Rare, Epic, Legendary and Mythic, and how many bonuses each rolls" width="100%">
 
 ## ◆ Every bonus is rolled on its own

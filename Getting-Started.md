@@ -2,6 +2,9 @@
 
 ## ◆ What you need
 
+The in-game Start Guide groups topics into expandable folders. Each skill has practical first steps;
+the book beside its XP bar in K opens that chapter directly.
+
 | | |
 |---|---|
 | <img src="images/icons/key.svg" width="22"> **Minecraft** | Java Edition **1.21.1**, owned separately — nothing of Mojang's is distributed with the pack |
@@ -64,9 +67,11 @@ every key two mods would otherwise share, so no key does two things. All keys ca
 | | |
 |---|---|
 | <img src="images/icons/tree.svg" width="28"> **You start untrained** | Twigs, dry shrubs, flowers, grass and loose pebbles are free, and so is small game. Everything else can be attempted — slowly, for a fraction of the yield. [Skills and Progression](Skills-and-Progression) |
-| <img src="images/icons/lumber.svg" width="28"> **Twigs and pebbles first** | 4 twigs → a twig bundle; 4 bundles → a plank. 4 pebbles → a pebble pile; 4 piles → cobblestone. A crafting table is four planks. |
-| <img src="images/icons/drop.svg" width="28"> **Make water safe** | A **waterskin** from twigs and leather or rabbit hide; a **fireplace** from twig bundles over pebble piles; boil your water on it. |
+| <img src="images/icons/lumber.svg" width="28"> **Twigs and pebbles first** | 4 twigs → a twig bundle; 4 bundles → a plank. 4 pebbles → a pebble pile; 4 piles → cobblestone. A crafting table is four planks. Most everyday recipes, including ordinary tools, need no training; high-end gear and advanced systems still do. Gathering is slower and yields less until trained. |
+| <img src="images/icons/drop.svg" width="28"> **Make water safe** | A **waterskin** from twigs and leather or rabbit hide; a **fireplace** from twig bundles over pebble piles; boil your water on it. Both starter recipes need no training. The Start Guide shows the inventory-grid steps to make your first crafting table. |
 | <img src="images/icons/pot.svg" width="28"> **Eat what keeps** | Food spoils. Bread, dried and salted provisions last. [Survival](Survival#food) |
 | <img src="images/icons/tower.svg" width="28"> **Stay near people** | Settlements soften the weather and have shops, inns and work; hostile creatures do not spawn close to them or along the roads. |
+| <img src="images/icons/tools.svg" width="28"> **Pack for the road** | A stitched backpack and sleeping bag provide storage and camping without moving your return point. The Start Guide covers recipes, the back slot and upgrades. [Survival](Survival#camping-and-backpacks) |
+| <img src="images/icons/farmer.svg" width="28"> **Ask before harvesting** | A farmer can sell you permission for a daylight crop shift. The farm keeps 30% of your actual yield. Food and minerals in village containers remain property; sneak-use shows theft warnings. [Law and Crime](Law-and-Crime) |
 | <img src="images/icons/story.svg" width="28"> **Talk to people** | Any resident can point you towards your land's main story, and towns are full of odd jobs. [Quests and Conversation](Quests-and-Conversation) |
 | <img src="images/icons/scales.svg" width="28"> **Mind who you are** | Your race changes how a town treats you — in prices and in greetings. [Factions and Faiths](Factions-and-Faiths) |

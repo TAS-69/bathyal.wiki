@@ -18,6 +18,23 @@ within about **24 blocks**, with a clear line of sight, and awake.
 | <img src="images/icons/swords.svg" width="30"> | **Murder needs no witness** — a body is its own evidence — and every guard and knight in sight turns on the killer. |
 | <img src="images/icons/scroll.svg" width="30"> | **Witnessed crimes add up** into one open case until it is settled. Unseen crimes are never charged. |
 
+Sneak-use a container to inspect its full inventory. A muted rust overlay marks goods that would count
+as theft; hovering shows the quantity and any personal share. Only ordinary junk, such as grass,
+non-food seeds and loose twigs or pebbles, is free. Food, crops, ores, nuggets, empty bottles and
+other goods remain protected.
+Your deposits remain yours through supported smelting, purification and brewing, and mixed stacks
+return your share first. Taking protected town goods still follows the witness rules above.
+
+Lootr chests, barrels and other supported loot containers generate your personal stock on first
+inspection. Reopening shows the same stock. **Open container** switches to the normal inventory, even
+while crouched, for depositing items or using its controls. Your deposits are recorded separately
+from other players' loot; newly refreshed stock does not inherit old personal claims.
+
+Village farmers offer paid daylight field work. Permission covers crops; livestock and farm structures
+remain private. The farm keeps 30% of actual post-training yield, set aside while harvesting, so leaving
+does not evade the share. Small fractions carry between shifts. Ripe crops reserve real seed for
+replanting, and permitted harvests can very rarely uncover a Bit. The Start Guide explains the details.
+
 ## ◆ Arrest
 
 <img src="images/art/arrest.svg" alt="Seen, the watch comes, the charge, cells, resist" width="100%">
@@ -38,7 +55,7 @@ changes what a particular person thinks of you, and never clears a fine, a case 
 
 <img src="images/art/stealth-eye.svg" alt="The stealth eye: unseen, half-seen, seen" width="100%">
 
-Crouch to move carefully; the **eye** by your crosshair shows how seen you are. Residents, guards and creatures share one
+Crouch to move carefully; the **eye** replaces your targeting reticle and shows how seen you are. Residents, guards and creatures share one
 model of detection:
 
 | | |

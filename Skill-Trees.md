@@ -14,12 +14,15 @@ zoomed, and every node says what it does when you point at it. Nodes are **gold*
 learn them now, pale when they need more points, dark until a joined node is learnt, and **red** once a choice has
 closed them.
 
+Hover a tree's XP bar to see the actions that earn experience for it, along with its current XP and the amount
+needed for the next level. This works in both the overview and the open tree.
+
 ### How to read a tree
 
 | | |
 |:-:|---|
 | <img src="images/art/node-trade.svg" width="40"> | **A trade node** — the tree's larger steps, drawn branching from the root. Between them sit small steps: a few per cent of a stat, a point of luck or fortune. |
-| <img src="images/art/node-gate.svg" width="40"> | **A gate** — this node lets you do a kind of work at full pace and yield. Its text says what the work costs until you have it. |
+| <img src="images/art/node-gate.svg" width="40"> | **A gate** — this node restores full gathering efficiency or crafting XP, or unlocks advanced work. Its text says what the work costs until you have it. |
 | <img src="images/art/node-keystone.svg" width="40"> | **A keystone** — they come in pairs joined by a red **OR**: take one and the other closes for good. |
 
 | | |
@@ -205,13 +208,13 @@ closed them.
 
 **39 nodes** — 13 trade nodes, shown below in the order the tree opens them, and 26 small steps between them.
 
-**Experience from:** Smelt metal (+3) · Forge tools & weapons (+8) · Forge armour & shields (+10) · Salvage worn gear at an anvil (+3)
+**Experience from:** Smelt metal (+3) · Forge tools & weapons (+8) · Forge armour & shields (+10) · Make a portable blast furnace (+8) · Salvage worn gear at an anvil (+3)
 
 | Node | Does |
 |---|---|
-| **Smelter** | Work the forge: craft iron and gold tools, weapons and shears, and use the blast furnace. |
+| **Smelter** | Iron and gold tools, weapons and shears are craftable from the start; Smelter grants full Smithing XP for them and permits blast-furnace use. +5% pickaxe durability. |
 | **Fuel Economy** | A steady fire. Tools you use wear 10% slower. |
-| **Ironwork** | Forge iron and gold armour, shields, anvils and metal knives. |
+| **Ironwork** | Full Smithing XP for iron and gold armour, shields, anvils and metal knives. Ordinary tools need no Ironwork unlock. |
 | **Tempering** | Ability: gear you craft may come out tempered (Unbreaking I). |
 | **Salvage** | Ability: sneak-use an anvil with worn gear to break it back into its metal. |
 | **Weaponsmith** | Keystone — edges. +8% melee damage; your weapons wear 20% slower. <sub>*Exclusive with Armorsmith.*</sub> |
@@ -233,11 +236,11 @@ closed them.
 
 | Node | Does |
 |---|---|
-| **Spinner** | Spin and sew: craft cloth and simple garments — shirts, tunics, caps, trousers, skirts, socks and sashes — and the clothcrafting tools; use the loom and clothcrafting station. |
+| **Spinner** | Full crafting XP for cloth, simple garments and clothcrafting tools. |
 | **Cobbler** | Sturdy stitching. Armour wears 15% slower. |
-| **Leatherworker** | Work hide into leather armour, gloves, straps and bundles, and leather belts, boots, bracers, jerkins and aprons. |
-| **Insulation** | Sew climate clothing for taiga, snow, savanna, swamp, jungle and desert, and coats, greatcoats, hoods, fur hats, mittens and mantles. Layered clothing also grants +0.5 heat and cold resistance. |
-| **Fine Attire** | Sew silk, wool and denim garments, capes, hats and fine accessories — doublets, bodices, veils, feathered hats — and jewellery: rings, bangles, necklaces, torcs and circlets. |
+| **Leatherworker** | Full crafting XP for leather armour, gloves, straps, bundles and leather garments. |
+| **Insulation** | Full crafting XP for climate clothing. Layered clothing grants +0.5 heat and cold resistance. |
+| **Fine Attire** | Full crafting XP for fine garments, accessories and jewellery. |
 | **Warmweave** | Keystone — northern gear. +1.5 cold resistance, and less damage from freezing. <sub>*Exclusive with Coolweave.*</sub> |
 | **Coolweave** | Keystone — desert and sea gear. +1.5 heat resistance, and less damage from fire. <sub>*Exclusive with Warmweave.*</sub> |
 | **Enchanted Weave** | Keystone — cloth that turns spells. -12% magic damage taken. <sub>*Exclusive with Master Tanner.*</sub> |
@@ -255,14 +258,14 @@ closed them.
 
 | Node | Does |
 |---|---|
-| **Stonelayer** | Cut and lay worked stone: craft bricks and stone bricks, and use the stonecutter. |
+| **Stonelayer** | Full crafting XP for stone-working tools. +0.5 block building reach. |
 | **Quick Build** | Longer reach while building. +1 block reach. |
 | **Plumb Line** | Sure footing on scaffolds. +2 safe fall distance. |
-| **Fortifier** | Build defences: iron doors, trapdoors and bars, and walls. |
+| **Fortifier** | Full crafting XP for iron doors, trapdoors and bars. |
 | **Load-Bearing** | You know how stone falls. -30% damage from explosions and falling. |
 | **Architect** | Keystone — large forms. +1.5 block reach; pickaxes wear 20% slower. <sub>*Exclusive with Fortress-Wright.*</sub> |
 | **Fortress-Wright** | Keystone — siege-proofing. +2 armour, -25% explosion damage. <sub>*Exclusive with Architect.*</sub> |
-| **Grand Works** | Monumental stone: chiseled stone, deepslate and quartz, pillars and lodestones. |
+| **Grand Works** | Build lodestones for navigation. |
 | **Master Builder** | Keystone — the builder's eye. +2 block reach, +15% mining speed. <sub>*Exclusive with Bulwark.*</sub> |
 | **Bulwark** | Keystone — hold the walls. -15% damage taken while blocking or in heavy armour. <sub>*Exclusive with Master Builder.*</sub> |
 | **Stonecarver** | Keystone — statuary and fine stone. Villagers trade 6% cheaper; +0.5 Luck. <sub>*Exclusive with Sapper.*</sub> |
@@ -274,21 +277,21 @@ closed them.
 
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
-**Experience from:** Cook food (+2) · Prepare dishes (+3) · Eat a meal (+2)
+**Experience from:** Cook food (+2) · Prepare dishes (+3)
 
 | Node | Does |
 |---|---|
-| **Cook** | Cook proper dishes: use the cooking pot, skillet and stove, and craft them — soups, stews, porridges and each land's dishes. |
+| **Cook** | Full crafting XP for soups, stews, porridges and regional dishes. +5% food value. |
 | **Nutrition** | Every meal goes further: +15% nourishment from food. |
-| **Preserver** | Salt, smoke, dry and pickle: use the smoker; jams, pickles, smoked cheese, cured ham, sausage and jerky. |
-| **Rations** | Compact food for the road: sandwiches, wraps, pies, pasties, hardtack, waybread, pemmican and each land's rations. |
+| **Preserver** | Full crafting XP for salted, smoked, dried and pickled provisions. |
+| **Rations** | Full crafting XP for sandwiches, wraps, pies, hardtack, waybread and pemmican. |
 | **Hearty Meals** | A hearty meal (6+ hunger) grants Regeneration for 8 seconds. |
-| **Delicacies** | Rare dishes and feasts: roasts, glazed ham, tarts, cakes, custard, sweetmeats and the four regional feasts. |
+| **Delicacies** | Full crafting XP for roasts, tarts, cakes and regional feasts. |
 | **Feastmaster** | Keystone — shared tables. Allies near you gain Saturation while you stand by a lit campfire. <sub>*Exclusive with Field Cook.*</sub> |
 | **Field Cook** | Keystone — cooking anywhere. +20% nourishment; hearty meals also grant Speed for 30 s. <sub>*Exclusive with Feastmaster.*</sub> |
 | **Banquet** | Keystone — the laid feast. Hearty meals grant Health Boost for 2 minutes. <sub>*Exclusive with Iron Rations.*</sub> |
 | **Iron Rations** | Keystone — food that keeps you going. +30% nourishment, and less damage from starving. <sub>*Exclusive with Banquet.*</sub> |
-| **Master Brewer** | Keystone — brewing: worts, musts and mashes that ferment into ale, mead, cider and wine; distil spirits and mix liqueurs, toddies and grog. Hearty meals grant Resistance for 30 s. <sub>*Exclusive with Campaign Cook.*</sub> |
+| **Master Brewer** | Full crafting XP for brewing ingredients that ferment into ale, mead and wine, spirits and mixed drinks. Hearty meals grant Resistance for 30 s. <sub>*Exclusive with Campaign Cook.*</sub> |
 | **Campaign Cook** | Keystone — feed an army. +25% nourishment; allies by your campfire regenerate. <sub>*Exclusive with Master Brewer.*</sub> |
 
 ### Alchemy & Medicine
@@ -297,14 +300,14 @@ closed them.
 
 **39 nodes** — 13 trade nodes, shown below in the order the tree opens them, and 26 small steps between them.
 
-**Experience from:** Brew at a brewing stand (+4) · Heal (per heart) · Craft remedies (+6) · Treat a patient (+4)
+**Experience from:** Collect freshly brewed potions (+4) · Craft remedies (+6) · Treat a patient (+4)
 
 | Node | Does |
 |---|---|
-| **Apothecary** | Brew remedies and potions: use and craft the brewing stand; distil aqua vitae and make tinctures, salves, antidotes, tonics and warming or cooling draughts. |
+| **Apothecary** | Full crafting XP for remedies, potions, aqua vitae, tinctures, salves and warming or cooling draughts. |
 | **Field Medic** | Ability: sneak-use a person or animal with paper as a bandage — heals 4 and cures poison (every 10 s). |
 | **Distiller** | Potions you drink last 20% longer. |
-| **Physician** | Advanced healing: golden apples, glistering melon, fermented spider eyes, vitality elixirs, restoratives, the panacea, and potent or lasting elixirs. +10% healing. |
+| **Physician** | Full crafting XP for advanced healing ingredients and elixirs. +10% healing. |
 | **XP Distillation** | Ability: sneak-use a glass bottle to bottle 10 experience points. |
 | **Healer** | Keystone — cures and regen. +20% healing, +20% natural regeneration. <sub>*Exclusive with Chemist.*</sub> |
 | **Chemist** | Keystone — poisons and acids. -30% magic damage (poison, harming) taken; potions last 25% longer. <sub>*Exclusive with Healer.*</sub> |
@@ -321,14 +324,14 @@ closed them.
 
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
-**Experience from:** Enchant an item (per level) (+3 per level) · Use a grindstone (+3) · Use an anvil (+2)
+**Experience from:** Enchant an item (per level) (+3 per level) · Finish work at a grindstone (+3) · Finish work at an anvil (+2)
 
 | Node | Does |
 |---|---|
 | **Enchanter** | Enchant: use and craft the enchanting table. +1 level refunded per enchantment. |
 | **Lorekeeper** | Better outcomes: +1 Luck, +5% experience. |
 | **XP Well** | Ability: sneak-use a glass bottle to bottle 10 experience points. |
-| **Runesmith** | Carve and scrape runes: use and craft the grindstone. +1 more level refunded. |
+| **Runesmith** | Full crafting XP for rune-work and grindstones. +1 enchanting level refund. |
 | **Disenchant** | The grindstone gives back more: +10% experience. |
 | **Warden Runes** | Keystone — warding. -15% magic and -10% ranged damage taken. <sub>*Exclusive with War Runes.*</sub> |
 | **War Runes** | Keystone — offence. +10% melee and +10% magic damage. <sub>*Exclusive with Warden Runes.*</sub> |
@@ -348,11 +351,11 @@ closed them.
 
 | Node | Does |
 |---|---|
-| **Mechanic** | The capped mechanism set: craft Create shafts, cogs, water wheels, presses, mills, fans, saws and drills. |
+| **Mechanic** | Full crafting XP for basic mechanisms and workshop parts. |
 | **Millwright** | Mills and presses run true: tools wear 10% slower. |
 | **Tinker** | Handy with mechanisms: +1 block reach. |
-| **Siegewright** | Build siege engines: mortars, culverins, trebuchets, catapults, ballistae, rams and ladders. |
-| **Shipwright** | Build cargo boats (chest boats); boats you steer are 10% faster. |
+| **Siegewright** | Build siege engines and heavy cannon; full crafting XP for their parts. |
+| **Shipwright** | Full crafting XP for shipwright fittings. Boats you steer are 10% faster; vessels are commissioned from a shipwright. |
 | **Siege Engineer** | Keystone — artillery. +20% ranged damage; -30% explosion damage. <sub>*Exclusive with Fleet Builder.*</sub> |
 | **Fleet Builder** | Keystone — ships. Boats you steer are 20% faster; +15% swimming efficiency. <sub>*Exclusive with Siege Engineer.*</sub> |
 | **Master Works** | The top of the capped ceiling: brass casing, mechanical crafters and arms, deployers, bearings, vaults and tanks. |
@@ -438,7 +441,7 @@ closed them.
 
 **36 nodes** — 12 trade nodes, shown below in the order the tree opens them, and 24 small steps between them.
 
-**Experience from:** Damage blocked by a shield (per 5 blocked) · Damage taken in armour (½ per damage)
+**Experience from:** Damage blocked by a shield (per 5 blocked) · Take combat damage while wearing armour (½ per damage)
 
 | Node | Does |
 |---|---|
@@ -490,10 +493,10 @@ closed them.
 
 | Node | Does |
 |---|---|
-| **Initiate of the Weave** | Cast nature, ice and lightning spells (Iron's Spells), and use Ars Nouveau spell books. Your Nature Grimoire holds Oakskin. +20 max mana. Tier IV+ spells consume glow berries; legendary spells also a Weald-jade. Craft the Oaken Focus. |
+| **Initiate of the Weave** | Cast nature, ice and lightning spells (Iron's Spells), and use Ars Nouveau spell books. Your Nature Grimoire holds Oakskin. +20 max mana. Tier IV+ spells consume glow berries; legendary spells also a Weald-jade. Full crafting XP for the Oaken Focus. |
 | **Verdant Touch** | Learn Icicle. Crops around you grow faster; each nature spell you cast mends you a little; +10% nature spell power. |
 | **Beast Speech** | Wild animals leave you be unless you strike first; -15% damage from beasts. |
-| **Grovecaller** | Unlock uncommon Nature spells; learn Root and Poison Splash. Foes who strike you in melee may be caught by thorns and rooted. +1 nature spell level. Craft the Weald-jade Focus. |
+| **Grovecaller** | Unlock uncommon Nature spells; learn Root and Poison Splash. Foes who strike you in melee may be caught by thorns and rooted. +1 nature spell level. Full crafting XP for the Weald-jade Focus. |
 | **Weave-Well** | Your mana returns twice as fast among trees, in rain, or standing in water; +15 max mana. |
 | **Mending Bloom** | Learn Frostwave. Allies near you regenerate while you stand in rain or by a campfire. |
 | **Sky-Spark** | Learn Electrocute and Shockwave; +10% lightning spell power. |
@@ -515,12 +518,12 @@ closed them.
 
 | Node | Does |
 |---|---|
-| **Ember Adept** | Cast fire and evocation spells (Iron's Spells). Your Forge Grimoire holds Firebolt. +20 max mana. Tier IV+ spells consume blaze powder; legendary spells also an Emberiron ingot. Craft the Ember Charm. |
+| **Ember Adept** | Cast fire and evocation spells (Iron's Spells). Your Forge Grimoire holds Firebolt. +20 max mana. Tier IV+ spells consume blaze powder; legendary spells also an Emberiron ingot. Full crafting XP for the Ember Charm. |
 | **Forgeheart** | Heat-born: your mana returns twice as fast near fire, lava or a forge, or in hot lands. +1 heat resistance, -20% fire damage. |
 | **Cinder Bolt** | Learn Fire Arrow and Scorch; +1 fire spell level; +10% fire spell power. |
 | **Bellows Breath** | Learn Gust and Firecracker; +15 max mana; +10% mana regeneration. |
 | **Molten Weapon** | For 20 s after you cast a fire spell, your weapon burns: melee blows set foes alight. +15% melee damage to burning foes. |
-| **Quake** | Unlock uncommon spells; learn Spectral Hammer and Magma Bomb. Landing from a fall of 4+ blocks slams foes around you. +1 evocation spell level. Craft the Emberiron Focus. |
+| **Quake** | Unlock uncommon spells; learn Spectral Hammer and Magma Bomb. Landing from a fall of 4+ blocks slams foes around you. +1 evocation spell level. Full crafting XP for the Emberiron Focus. |
 | **Pyromancer** | Keystone — burn and blast. Unlock rare spells; learn Fireball and Wall of Fire. +20% fire spell power; +15% magic damage. Craft the Forgeheart Focus. <sub>*Exclusive with Ironsong.*</sub> |
 | **Ironsong** | Keystone — forge-blessed arms. Unlock rare spells; learn Shield. Each forge spell tempers the weapon in your hand (repairs it a little). +10% melee damage; gear wears 20% slower. Craft the Forgeheart Focus. <sub>*Exclusive with Pyromancer.*</sub> |
 | **Eruption** | Learn Heat Surge; +1 fire spell level; -30% explosion damage. |
@@ -539,10 +542,10 @@ closed them.
 
 | Node | Does |
 |---|---|
-| **Acolyte of the Light** | Cast holy spells (Iron's Spells). Your Holy Grimoire holds Guiding Bolt. +20 max mana. Tier IV+ spells consume glowstone dust; legendary spells also a Sunstone. Craft the Votive Charm. |
+| **Acolyte of the Light** | Cast holy spells (Iron's Spells). Your Holy Grimoire holds Guiding Bolt. +20 max mana. Tier IV+ spells consume glowstone dust; legendary spells also a Sunstone. Full crafting XP for the Votive Charm. |
 | **Blessing** | Learn Blessing of Life. Each holy spell you cast lifts one ailment from you. +15% healing; +10% holy spell power. |
 | **Warding Light** | Learn Fortify. -20% damage from the corrupt and undead. |
-| **Smite** | Unlock uncommon Holy spells; learn Heal and Divine Smite. +20% damage to the corrupt and undead; +1 holy spell level. Craft the Sunstone Focus. |
+| **Smite** | Unlock uncommon Holy spells; learn Heal and Divine Smite. +20% damage to the corrupt and undead; +1 holy spell level. Full crafting XP for the Sunstone Focus. |
 | **Dawnlight** | Your mana returns twice as fast in open daylight or by candle and lantern light; +15 max mana. |
 | **Sanctuary** | Learn Cloud of Regeneration. Cast a holy spell while crouching to ward the ground for 20 s: foes inside are slowed and revealed, allies shielded. Allies near you gain Resistance by a campfire. |
 | **Cleric** | Keystone — cures and revives. Unlock rare spells; learn Greater Heal and Healing Circle. +25% healing; allies near you regenerate in combat. Craft the Dawnlight Reliquary. <sub>*Exclusive with Templar.*</sub> |

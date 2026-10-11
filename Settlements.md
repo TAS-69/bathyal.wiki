@@ -9,6 +9,10 @@ Recent building work refines purposeful interiors, household facilities, lightin
 pedestrian access. New routes use stairs at one-block rises, with controlled checks for access to workplaces
 and beds. Fresh worlds are needed to see revised generation; existing buildings are not replaced.
 
+Residents' cards, occupation badges and service markers follow their appointed work. Temple keepers
+show as keepers and open Worship; innkeepers offer rooms, and craft teachers teach their own trade.
+Corrected service markers refresh as their residents are encountered again in an existing save.
+
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/city-plans.png" alt="The street plans of Valeria, Everbloom and Firehaven" width="100%">
 
 ## ◆ How each people builds
@@ -130,3 +134,9 @@ and lighthouses. The road runs down to the water and every pier can be walked en
 
 
 <sub>⚓ = a harbour. Read from the current build's world plan.</sub>
+
+Natural hostile spawns keep irregular clearances around inhabited ground and fields (15–30 blocks),
+and around every road or path (5–10 blocks beyond its width). These clearances follow the generated
+layout automatically. Outside them, wilderness encounters range from common threats to smaller pockets
+of dangerous and rare enemies. Nights retain a slight increase. Roads reduce spawn risk; they do not
+prevent enemies already nearby from approaching.

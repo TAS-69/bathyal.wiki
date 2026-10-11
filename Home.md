@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**[◈ &nbsp;Download v0.11.31](https://github.com/TAS-69/bathyal/releases)** &nbsp;·&nbsp;
+**[◈ &nbsp;Download v0.11.43](https://github.com/TAS-69/bathyal/releases)** &nbsp;·&nbsp;
 **[◆ &nbsp;Roadmap](Roadmap)** &nbsp;·&nbsp;
 **[▸ &nbsp;Getting started](Getting-Started)** &nbsp;·&nbsp;
 **[▪ &nbsp;Repository](https://github.com/TAS-69/bathyal)**
@@ -14,23 +14,35 @@ hand-mapped world of three settled lands and a drowned one, and everything — w
 ship — has to be earned. Its society is stratified and prejudiced by design: the race you choose changes the price you
 pay, the work you are offered and how a town greets you.
 
+The current update brings easier everyday crafting, an activity-following survival HUD, camping
+backpacks, paid field work and more consistent container theft. Wilderness encounters follow actual
+settlement and road layouts. See the [release notes](https://github.com/TAS-69/bathyal/releases/tag/v0.11.43)
+for all changes since the previous public build.
+
 <img src="images/art/facts-home.svg" alt="Six races, twenty-three callings, the skill trees, settlements and quests" width="100%">
 
-> **Alpha · v0.11.31.** Features are missing, numbers are untuned and worlds will not survive updates — the
+> **Alpha · v0.11.43.** Features are missing, numbers are untuned and worlds will not survive updates — the
 > [Roadmap](Roadmap) shows exactly where each system stands. **This wiki is spoiler-free:** it covers the world, its
 > peoples and their recorded history, and how every system works. The story is left for you to play.
 
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/rule.svg" alt="" width="100%">
 
-### In v0.11.31
+### In v0.11.43
 
-New places and encounters await beyond familiar routes. Architecture, interiors, lighting, pedestrian access,
-residents and voices have been refined, alongside fixes to training, faith, wanted cases, equipment, casting and
-fleet persistence. Names and routes for discoveries stay out of this wiki.
+Everyday recipes are easier to start while gathering and skill growth remain demanding. The Start Guide
+has folders and discipline chapters; calling bonuses unlock their real starting nodes. A compact seasonal
+HUD follows the last skill practised, and camping backpacks offer storage and a bedroll.
 
-Core systems have passed basic play checks; full campaign, multiplayer, balance and extended performance
-acceptance remain open. See the [release notes](https://github.com/TAS-69/bathyal/releases/tag/v0.11.31)
-and [Roadmap](Roadmap). Start a fresh world to see the current generation.
+Farmers offer paid crop shifts with a withheld yield share and seed-backed replanting. Container warnings
+protect valuable stock while remembering personal deposits and supported processed outputs. First-open
+loot containers now work in both inspection and native menus. Wilderness protection follows settlement
+and road layouts, with a broader range of predators and roaming bandits. Distant atmosphere has also
+been refined; discoveries remain unnamed here.
+
+Earlier basic core-system play checks are supplemented by controlled tests of the newer features.
+Full campaign, multiplayer, balance and extended performance acceptance remain open. See the
+[release notes](https://github.com/TAS-69/bathyal/releases/tag/v0.11.43) and [Roadmap](Roadmap).
+Start a fresh world to see the current generation.
 
 ### The world
 
