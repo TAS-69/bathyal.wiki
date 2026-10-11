@@ -6,8 +6,8 @@ band against you — and every threat is telegraphed before it kills.
 <img src="images/photo/farmland.jpg" alt="Farmland at the end of a season" width="100%">
 
 The survival strip matches the hotbar's width and height. Armour sits above health on the left; thirst
-above hunger on the right. The central thermometer changes colour with temperature, with moving arrows
-for warming or cooling and frost or flames at dangerous extremes. A moving seasonal ribbon sits above
+above hunger on the right. The original temperature symbol is scaled to fit the centre, retaining its
+colours, arrows and cold/heat warnings. A moving seasonal ribbon sits above
 the bars; activity XP runs beneath them. Open chat and hover an indicator for its details, or use H
 for the full Health tab. Air and mount controls appear only when needed.
 

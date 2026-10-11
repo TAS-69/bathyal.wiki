@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**[◈ &nbsp;Download v0.11.43](https://github.com/TAS-69/bathyal/releases)** &nbsp;·&nbsp;
+**[◈ &nbsp;Download v0.11.44](https://github.com/TAS-69/bathyal/releases)** &nbsp;·&nbsp;
 **[◆ &nbsp;Roadmap](Roadmap)** &nbsp;·&nbsp;
 **[▸ &nbsp;Getting started](Getting-Started)** &nbsp;·&nbsp;
 **[▪ &nbsp;Repository](https://github.com/TAS-69/bathyal)**
@@ -16,18 +16,18 @@ pay, the work you are offered and how a town greets you.
 
 The current update brings easier everyday crafting, an activity-following survival HUD, camping
 backpacks, paid field work and more consistent container theft. Wilderness encounters follow actual
-settlement and road layouts. See the [release notes](https://github.com/TAS-69/bathyal/releases/tag/v0.11.43)
+settlement and road layouts. See the [release notes](https://github.com/TAS-69/bathyal/releases/tag/v0.11.44)
 for all changes since the previous public build.
 
 <img src="images/art/facts-home.svg" alt="Six races, twenty-three callings, the skill trees, settlements and quests" width="100%">
 
-> **Alpha · v0.11.43.** Features are missing, numbers are untuned and worlds will not survive updates — the
+> **Alpha · v0.11.44.** Features are missing, numbers are untuned and worlds will not survive updates — the
 > [Roadmap](Roadmap) shows exactly where each system stands. **This wiki is spoiler-free:** it covers the world, its
 > peoples and their recorded history, and how every system works. The story is left for you to play.
 
 <img src="https://raw.githubusercontent.com/TAS-69/bathyal/main/assets/rule.svg" alt="" width="100%">
 
-### In v0.11.43
+### In v0.11.44
 
 Everyday recipes are easier to start while gathering and skill growth remain demanding. The Start Guide
 has folders and discipline chapters; calling bonuses unlock their real starting nodes. A compact seasonal
@@ -41,7 +41,7 @@ been refined; discoveries remain unnamed here.
 
 Earlier basic core-system play checks are supplemented by controlled tests of the newer features.
 Full campaign, multiplayer, balance and extended performance acceptance remain open. See the
-[release notes](https://github.com/TAS-69/bathyal/releases/tag/v0.11.43) and [Roadmap](Roadmap).
+[release notes](https://github.com/TAS-69/bathyal/releases/tag/v0.11.44) and [Roadmap](Roadmap).
 Start a fresh world to see the current generation.
 
 ### The world
